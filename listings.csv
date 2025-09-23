@@ -309,8 +309,7 @@ id,name,host_id,host_name,neighbourhood_group,neighbourhood,latitude,longitude,r
 5622545,Type loft 70m² avec vue sur la Garonne,28729326,Véronique,Bordeaux,Centre ville (Bordeaux),44.8367,-0.56739,Entire home/apt,,30,80,2024-06-22,0.66,1,0,0,"Available with a mobility lease only (""bail mobilité"")"
 5638100,Appartement idéal pour Vinexpo,14844891,Yassmine,Bordeaux,Centre ville (Bordeaux),44.84412,-0.57291,Entire home/apt,,365,0,,,1,0,0,
 5644345,Maison de ville avec piscine,22484248,Olivier,Bgles,Bgles,44.81005,-0.56684,Entire home/apt,190,7,6,2020-08-01,0.07,1,338,0,
-5657205,"Maison Piscine Jardin Bordeaux 5 - 
-8 personnes",29322226,Agnès Et Jean Luc,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82206,-0.6061,Entire home/apt,245,4,14,2023-08-27,0.12,3,203,0,
+5657205,"Maison Piscine Jardin Bordeaux 5 - 8 personnes",29322226,Agnès Et Jean Luc,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82206,-0.6061,Entire home/apt,245,4,14,2023-08-27,0.12,3,203,0,
 5666740,Appartement loft 2/4/6 p Bordeaux,29366443,Jeanne,Bordeaux,Nansouty - Saint Gens,44.82126,-0.56754,Entire home/apt,140,365,47,2021-05-16,0.38,1,365,0,
 5678939,Plein centre M cosy,29443702,Jean Claude,Bordeaux,Centre ville (Bordeaux),44.84297,-0.57922,Entire home/apt,71,3,201,2025-06-11,1.61,1,330,25,33063000671C6
 5695944,Bienvenue,22198122,Julie,Merignac,Les Eyquems,44.83003,-0.64852,Private room,31,1,108,2025-05-01,0.86,4,268,1,
@@ -403,10 +402,7 @@ id,name,host_id,host_name,neighbourhood_group,neighbourhood,latitude,longitude,r
 6469897,Vinexpo beau studio de 35m2,30903010,Valerie,Bordeaux,Nansouty - Saint Gens,44.82239,-0.58346,Entire home/apt,,365,0,,,1,0,0,
 6470620,Maison à Pessac (15' Bordeaux) 6-7 personnes,33803335,Wei,Pessac,Saige,44.79113,-0.63441,Entire home/apt,,4,0,,,1,0,0,
 6479298,Ideal home for the holidays,6064030,Nicolas,Pessac,France Alouette,44.79122,-0.66583,Entire home/apt,520,6,11,2024-08-10,0.10,2,11,2,
-6491483,"Luxe 110m2 
-5 Étoiles 
-Vue Opera 
-Clim ,Ascenseur",33828687,Martine,Bordeaux,Centre ville (Bordeaux),44.84307098388672,-0.5750579833984375,Entire home/apt,300,5,55,2025-06-19,0.45,1,22,11,3306300326213
+6491483,"Luxe 110m2 5 Étoiles Vue Opera Clim ,Ascenseur",33828687,Martine,Bordeaux,Centre ville (Bordeaux),44.84307098388672,-0.5750579833984375,Entire home/apt,300,5,55,2025-06-19,0.45,1,22,11,3306300326213
 6492901,GITE DE VILLE + cour et petit garage,33884622,Marion,Lormont,Lormont,44.87729,-0.53347,Entire home/apt,100,4,35,2025-03-08,0.29,1,357,2,03302033-24916-0003 classement meuble tourisme 3 etoiles
 6497569,Petit hôtel particulier,33963484,Clo,Bordeaux,Bordeaux Sud,44.83121,-0.56796,Entire home/apt,98,2,263,2025-06-22,2.39,1,300,38,3306300039960
 6500847,Chambre,22431689,Audrey,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.8661,-0.73078,Private room,,1,29,2018-10-03,0.24,2,0,0,
@@ -642,8 +638,7 @@ Clim ,Ascenseur",33828687,Martine,Bordeaux,Centre ville (Bordeaux),44.8430709838
 8249132,Appartement proche place VICTOIRE,43501144,Karine,Bordeaux,Bordeaux Sud,44.82983,-0.56798,Entire home/apt,,365,31,2018-04-02,0.26,1,0,0,
 8280212,Charmant T3 aux portes de Bordeaux - 2 chambres,28061517,Alexandra,Lormont,Lormont,44.872,-0.51473,Entire home/apt,61,1,175,2025-06-10,1.50,1,114,73,
 8304503,Beau T2 en hyper centre de Bordeaux,15775739,Lucie,Bordeaux,Centre ville (Bordeaux),44.84018,-0.57496,Entire home/apt,,365,23,2018-06-24,0.19,1,0,0,
-8308499,"Echoppe bordelaise
-rénovée avec Jardin",35989969,Christine,Bordeaux,Caudran,44.83915,-0.6042,Entire home/apt,130,2,77,2025-06-09,0.73,1,23,4,33063000337EA
+8308499,"Echoppe bordelaisen rénovée avec Jardin",35989969,Christine,Bordeaux,Caudran,44.83915,-0.6042,Entire home/apt,130,2,77,2025-06-09,0.73,1,23,4,33063000337EA
 8319554,Chambre AUDE proche Bordeaux à 10 mn de l'aéroport,43859786,Geneviève,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.8812,-0.69413,Private room,38,1,156,2025-06-18,1.57,5,212,24,
 8321433,Studio indépendant de 25 m2.,39591008,Colette,Merignac,Centre ville (Merignac),44.83751,-0.64527,Entire home/apt,43,4,116,2025-01-24,0.99,2,273,2,
 8349833,T3 Meublé proche aéroport,44008066,Jean-Louis,Merignac,Capeyron,44.86132,-0.64304,Entire home/apt,81,3,58,2025-06-10,0.52,1,342,2,
@@ -1519,12 +1514,10 @@ rénovée avec Jardin",35989969,Christine,Bordeaux,Caudran,44.83915,-0.6042,Enti
 14879922,Belle villa avec tout confort,29638071,Manuel,Blanquefort,Blanquefort,44.92072,-0.64301,Private room,126,1,0,,,1,364,0,
 14898280,"Appt T2 à Gradignan, logement entier",74645028,Julie,Gradignan,Gradignan,44.77448,-0.61821,Entire home/apt,40,400,23,2021-08-01,0.23,1,364,0,
 14909763,300 mètres  place tourny,15961796,Chatta,Bordeaux,Centre ville (Bordeaux),44.84458209202663,-0.5807981640100479,Entire home/apt,,365,0,,,1,268,0,3306301059244
-14924243,"Chambre privée  ! Sdb, wc. Accès à
-la piscine",74117932,Dominique,Eysines,Eysines,44.88498,-0.65165,Private room,39,2,133,2025-06-15,1.25,3,106,16,
+14924243,"Chambre privée  ! Sdb, wc. Accès à la piscine",74117932,Dominique,Eysines,Eysines,44.88498,-0.65165,Private room,39,2,133,2025-06-15,1.25,3,106,16,
 14928068,Belles Prestations Bordeaux,58608723,Laurence & Yvan,Le Bouscat,Le Bouscat,44.86534,-0.5993,Entire home/apt,90,7,12,2023-10-28,0.11,2,332,0,
 14931897,La cabane du pêcheur,36761715,Florian,Pessac,Verthamon,44.8191,-0.61308,Entire home/apt,53,2,426,2025-06-07,4.02,2,300,65,
-14933251,"Maison avec piscine
-privée proche Bordeaux",34465074,Véronique,Bassens,Bassens,44.89773,-0.51271,Entire home/apt,120,7,33,2025-05-04,0.32,1,273,1,
+14933251,"Maison avec piscine privée proche Bordeaux",34465074,Véronique,Bassens,Bassens,44.89773,-0.51271,Entire home/apt,120,7,33,2025-05-04,0.32,1,273,1,
 14942447,BURDIGALA APPART triangle d'or meublé tourisme 4*,94005327,Jean-Luc,Bordeaux,Centre ville (Bordeaux),44.84345,-0.57973,Entire home/apt,140,5,93,2025-06-14,0.88,1,297,14,3306300007400
 14987817,Little house very quiet and confortable,20529471,Pascale,Le Bouscat,Le Bouscat,44.86551,-0.5899,Entire home/apt,,5,0,,,1,0,0,
 15005100,Lit 2 places proche de la Gare et Victoire,84773918,Goswin,Bordeaux,Bordeaux Sud,44.82361,-0.5627,Shared room,,1,13,2017-01-27,0.12,1,0,0,
@@ -1807,8 +1800,7 @@ privée proche Bordeaux",34465074,Véronique,Bassens,Bassens,44.89773,-0.51271,E
 18244283,Bx centre grande échoppe avec terrasse sur le toit,52683489,Stephane Et Amaïa,Bordeaux,Centre ville (Bordeaux),44.83847,-0.59472,Entire home/apt,239,2,101,2025-06-22,1.05,1,169,16,330630033232D
 18248183,T2 à 2.5 km gare de Bordeaux et centre ville,126096527,Etienne,Talence,Talence,44.80933,-0.57416,Entire home/apt,50,3,61,2024-08-21,0.62,1,35,3,
 18263408,Great 50m2 apartment in the heart of Bordeaux,19234147,Emma,Bordeaux,Centre ville (Bordeaux),44.83659,-0.56643,Entire home/apt,,365,4,2020-01-02,0.04,1,0,0,
-18277422,"Chambre dans une échoppe Bordeaux
-Direct aéroport",126376104,Sébastien,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83145,-0.59226,Private room,49,2,150,2024-06-29,1.52,2,184,1,33063002816E9
+18277422,"Chambre dans une échoppe Bordeaux Direct aéroport",126376104,Sébastien,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83145,-0.59226,Private room,49,2,150,2024-06-29,1.52,2,184,1,33063002816E9
 18278930,Beau appartement neuf lumineux à 10 min d Bx,126386455,Sana,Carbon-Blanc,Carbon-Blanc,44.90301,-0.50476,Entire home/apt,66,2,25,2024-05-20,0.25,3,178,0,
 18281447,Studio indépendant dans maison au calme,125579055,Lynda,Pessac,Le Vallon-Les Echoppes,44.81567,-0.62429,Entire home/apt,50,4,335,2025-06-13,3.36,2,118,30,
 18284058,Appartement lumineux zone piétonne,38318717,Bertrand,Bordeaux,Centre ville (Bordeaux),44.84116,-0.56844,Entire home/apt,86,2,29,2024-10-20,0.30,1,26,8,3306300581992
@@ -1890,8 +1882,7 @@ Direct aéroport",126376104,Sébastien,Bordeaux,Saint Augustin - Tauzin - Alphon
 18763995,Grande maison au calme avec piscine chauffée,78586330,Aude Et James,Villenave-d'Ornon,Villenave-d'Ornon,44.77602,-0.58109,Entire home/apt,,10,7,2021-08-21,0.07,2,214,0,
 18764420,❤ Quinconces - spacious flat & private parking ❤,130563377,François,Bordeaux,Centre ville (Bordeaux),44.84456,-0.57229,Entire home/apt,,3,20,2018-10-01,0.20,1,0,0,3306300124130
 18767789,Appartement Bordeaux Chartrons avec terrasse,52095188,Luc,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.854,-0.57763,Entire home/apt,190,3,85,2025-06-09,0.86,1,350,8,330630029262B
-18770897,"Petit apt en plein centre-ville
-City center flat",62213379,Marc  Et  Emilie,Bordeaux,Centre ville (Bordeaux),44.84109,-0.56961,Private room,,1,0,,,1,0,0,
+18770897,"Petit apt en plein centre-ville City center flat",62213379,Marc  Et  Emilie,Bordeaux,Centre ville (Bordeaux),44.84109,-0.56961,Private room,,1,0,,,1,0,0,
 18771445,Maison en pierre très calme aux portes de Bordeaux,34813678,Véronique,Le Bouscat,Le Bouscat,44.86586,-0.59306,Entire home/apt,96,2,123,2025-06-22,1.25,1,16,23,
 18780662,"Appartement standing 2 ch, 95m2 av parking, centre",72691486,Arnaud,Bordeaux,Centre ville (Bordeaux),44.84305,-0.5805,Entire home/apt,97,90,0,,,83,360,0,"Available with a mobility lease only (""bail mobilité"")"
 18780885,Appartement lumineux sur les quais de Bordeaux,85486619,Hugo,Bordeaux,Bordeaux Sud,44.83423,-0.56422,Entire home/apt,,365,2,2017-07-27,0.02,1,0,0,
@@ -1974,8 +1965,7 @@ City center flat",62213379,Marc  Et  Emilie,Bordeaux,Centre ville (Bordeaux),44.
 19138303,T3 rénové pour découvrir Bordeaux et sa région,68511412,Jean-Francois,Talence,Talence,44.79592,-0.59167,Entire home/apt,,3,9,2017-09-10,0.09,1,0,0,
 19140787,Cosy studio in the center of Bordeaux,80077973,Laila,Bordeaux,Centre ville (Bordeaux),44.84025,-0.57758,Entire home/apt,,365,4,2017-10-16,0.04,1,0,0,
 19141743,Maison cosy bordeaux,68250694,Bertrand,Le Bouscat,Le Bouscat,44.86383,-0.5878,Entire home/apt,,2,0,,,1,0,0,
-19145840,"Saint michel
-Grand appartement avec terrasse",133865906,Justin,Bordeaux,Bordeaux Sud,44.83328,-0.57191,Entire home/apt,,365,8,2019-11-11,0.11,1,0,0,
+19145840,"Saint michel Grand appartement avec terrasse",133865906,Justin,Bordeaux,Bordeaux Sud,44.83328,-0.57191,Entire home/apt,,365,8,2019-11-11,0.11,1,0,0,
 19147076,Grande chambre lumineuse avec terrasse,133864959,Justin,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83466,-0.57862,Private room,,1,0,,,1,0,0,
 19149721,Chambre dans appartement atypique centre Bordelais,123552777,Joris,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.8312,-0.57789,Private room,,1,10,2018-01-14,0.11,1,0,0,
 19151664,Maison de ville - Bdx centre - Spacieuse lumineuse,133900389,Annie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85255,-0.58942,Entire home/apt,104,4,111,2025-06-14,1.16,1,203,9,330630012179F
@@ -2149,9 +2139,7 @@ Grand appartement avec terrasse",133865906,Justin,Bordeaux,Bordeaux Sud,44.83328
 19954033,Studio indépendant avec terrasse,1381798,Mikael,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.89917,-0.74676,Entire home/apt,70,5,6,2025-06-18,0.24,2,62,4,
 19955593,"Echoppe 3 chambres et jardin, Sacré Coeur",66992075,Hervé,Bordeaux,Bordeaux Sud,44.82206,-0.56082,Entire home/apt,,365,10,2020-08-12,0.10,1,0,0,
 19956737,Suite Parentale avec salle de bain et WC privés.,6615833,Carole,Bordeaux,Bordeaux Maritime,44.8588,-0.55612,Private room,,1,42,2021-06-20,0.44,2,0,0,
-19958980,"Sweet home 
-proche aéroport / ESPE 
-English spoken",25955057,Cécile,Merignac,Bourran,44.85036,-0.63752,Private room,,1,17,2018-04-26,0.18,1,0,0,
+19958980,"Sweet home proche aéroport / ESPE English spoken",25955057,Cécile,Merignac,Bourran,44.85036,-0.63752,Private room,,1,17,2018-04-26,0.18,1,0,0,
 19959050,Maison et studio avec sa piscine privative,8957849,Gérald,Bgles,Bgles,44.80976,-0.55864,Entire home/apt,,7,0,,,1,0,0,
 19959976,Echoppe de caractère entièrement rénovée,141502558,Leila,Talence,Talence,44.81532,-0.58313,Entire home/apt,,5,1,2017-08-05,0.01,1,0,0,
 19961291,APPARTEMENT 3/4P 15MN BORDEAUX CENTRE BUS 2MN,63051681,Jean Michel,Pessac,Nos,44.81114,-0.64629,Entire home/apt,,2,4,2017-08-31,0.04,1,0,0,
@@ -2695,9 +2683,7 @@ English spoken",25955057,Cécile,Merignac,Bourran,44.85036,-0.63752,Private room
 24574575,*30m² équipé avec Parking*,106236031,Veronique,Bordeaux,Caudran,44.858,-0.62302,Entire home/apt,,6,143,2025-03-29,1.68,1,0,11,330630064822C
 24576043,Bel appartement Hyper Centre,16284074,Anne-Cécile,Bordeaux,Centre ville (Bordeaux),44.83962687863284,-0.5776925012469292,Entire home/apt,172,2,89,2025-06-21,3.13,1,201,31,3306300901103
 24593297,jolie chambre lumineuse dans colocation,131271145,Chloé,Bordeaux,Bordeaux Sud,44.82172,-0.56343,Private room,,2,11,2020-07-12,0.13,1,0,0,
-24594471,"2chambres SB & WC
-Privees climatisées
-dans Maison",129390263,Marie,Bordeaux,Caudran,44.83982,-0.61027,Private room,85,2,32,2025-05-31,1.25,1,2,9,
+24594471,"2chambres SB & WC Privees climatisées dans Maison",129390263,Marie,Bordeaux,Caudran,44.83982,-0.61027,Private room,85,2,32,2025-05-31,1.25,1,2,9,
 24603793,🛫❤️Romance in the heart of Bordeaux⭐️,57439819,Mathieu,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85183,-0.5783,Entire home/apt,281,3,231,2025-05-31,2.65,1,268,24,330630008411C
 24628086,Maison avec piscine sur 3100m de terrain arboré,100556567,Nicolas,Merignac,Beutre,44.80731,-0.70589,Entire home/apt,,6,16,2024-08-10,0.21,1,184,2,
 24636371,Appartement de type 3 avec balcon,186189674,Malick,Villenave-d'Ornon,Villenave-d'Ornon,44.77049,-0.58142,Entire home/apt,,1,5,2018-06-24,0.06,1,0,0,
@@ -3199,9 +3185,7 @@ dans Maison",129390263,Marie,Bordeaux,Caudran,44.83982,-0.61027,Private room,85,
 28998400,Cute&Cosy T2 Gambetta,218562389,Solène,Bordeaux,Centre ville (Bordeaux),44.83857,-0.57974,Entire home/apt,,365,6,2019-02-08,0.07,1,0,0,
 29020121,Le TEEN,218476326,Marc,Bordeaux,Bordeaux Sud,44.832763671875,-0.5640519857406616,Entire home/apt,,2,250,2025-06-22,3.06,1,310,55,33063005771C6
 29025666,ATELIER d'ARTISTE,45367152,Sébastien,Le Bouscat,Le Bouscat,44.86566,-0.59503,Entire home/apt,,3,6,2020-08-02,0.08,1,0,0,
-29047221,"Guest house - Type T2
-15 min de bordeaux 
-Au vert",6236753,Jérôme,Saint-Vincent-de-Paul,Saint-Vincent-de-Paul,44.94073,-0.46428,Entire home/apt,31,5,56,2025-05-13,0.77,1,117,13,
+29047221,"Guest house - Type T2 15 min de bordeaux Au vert",6236753,Jérôme,Saint-Vincent-de-Paul,Saint-Vincent-de-Paul,44.94073,-0.46428,Entire home/apt,31,5,56,2025-05-13,0.77,1,117,13,
 29053953,"Studio Talence, proche tramway, avec parking",218944511,Emmanuelle,Talence,Talence,44.81294,-0.58836,Entire home/apt,,2,133,2025-03-23,1.63,1,0,13,
 29073084,"Bordeaux, idéal famille !",219071347,Eléonore,Bordeaux,Caudran,44.86307,-0.62062,Entire home/apt,,4,19,2021-08-22,0.23,1,0,0,33063011227DF
 29090988,Appartement centre Bordeaux + parking,150262507,Tristan,Bordeaux,Centre ville (Bordeaux),44.84538,-0.57931,Entire home/apt,,365,1,2018-11-11,0.01,1,0,0,
@@ -3519,8 +3503,7 @@ Au vert",6236753,Jérôme,Saint-Vincent-de-Paul,Saint-Vincent-de-Paul,44.94073,-
 33207752,maison climatisee piscine aux portes de Bordeaux,91955790,Vincent,Blanquefort,Blanquefort,44.91028,-0.62987,Entire home/apt,300,7,12,2022-08-13,0.17,1,292,0,
 33219126,Appartement T2 entier avec jardin proche Bordeaux,250089377,Claire,Bgles,Bgles,44.80212,-0.54918,Entire home/apt,45,2,21,2024-12-29,0.28,1,175,1,
 33222367,Private room in the heart of Bordeaux Chartrons,2420500,Irene,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85223,-0.57191,Private room,45,2,64,2025-06-03,0.85,1,332,24,
-33233949,"Bordeaux centre à 2 pas.
-studio ensoleillé",45792008,Sylvie,Bordeaux,La Bastide,44.84217,-0.55103,Entire home/apt,59,2,117,2025-06-22,1.54,2,347,17,3306300591479
+33233949,"Bordeaux centre à 2 pas. studio ensoleillé",45792008,Sylvie,Bordeaux,La Bastide,44.84217,-0.55103,Entire home/apt,59,2,117,2025-06-22,1.54,2,347,17,3306300591479
 33237016,Appartement de haut standing BORDEAUX CENTRE 90m2,97499438,Anthony,Bordeaux,Bordeaux Sud,44.83447,-0.56766,Entire home/apt,,365,1,2019-04-07,0.01,1,83,0,
 33250042,Bordeaux Begles *4 stations de la gare Saint Jean,136959821,Nicole,Bgles,Bgles,44.81232,-0.5574,Entire home/apt,59,2,45,2024-09-19,0.60,1,217,2,
 33258610,Appartement lumineux,24515373,Ringo,Bordeaux,Centre ville (Bordeaux),44.83614,-0.56751,Entire home/apt,,365,13,2019-06-30,0.17,1,0,0,
@@ -4010,8 +3993,7 @@ studio ensoleillé",45792008,Sylvie,Bordeaux,La Bastide,44.84217,-0.55103,Entire
 36896351,beau meublé dans le centre historique,12348352,Philippe,Bordeaux,Bordeaux Sud,44.83508,-0.56962,Entire home/apt,97,1,552,2025-06-17,7.70,1,59,91,330630039633C
 36904850,T2 60 m2 au cœur de Bordeaux,64889324,Valentin,Bordeaux,La Bastide,44.83973,-0.55809,Entire home/apt,,365,8,2020-08-22,0.11,1,0,0,
 36912257,Charmant appartement au coeur de Bordeaux,276273367,Wafae,Bordeaux,Bordeaux Sud,44.82932,-0.56623,Entire home/apt,,365,13,2019-12-08,0.18,1,0,0,
-36933518,"Guesthouse proche Bordeaux / Parking
-Piscine",273589324,Anne,Eysines,Eysines,44.87955,-0.66286,Entire home/apt,117,1,92,2025-06-01,1.28,1,271,10,
+36933518,"Guesthouse proche Bordeaux / Parking Piscine",273589324,Anne,Eysines,Eysines,44.87955,-0.66286,Entire home/apt,117,1,92,2025-06-01,1.28,1,271,10,
 36933865,Appartement tout confort - terrasse 45m2 - quais,31000600,Vlad',Bordeaux,Bordeaux Maritime,44.86113,-0.55512,Entire home/apt,,365,6,2019-10-30,0.08,1,0,0,
 36941454,Studio Centre de Bordeaux (Victoire),116262941,Célia,Bordeaux,Bordeaux Sud,44.83058,-0.57172,Entire home/apt,,3,92,2025-06-10,1.28,1,0,30,33063005627B8
 36952671,"Grand T2 calme, Quai des Chartrons, Cité Mondiale",34262491,Nadège,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.8517,-0.57093,Entire home/apt,,3,41,2022-11-01,0.57,1,0,0,3306300406965
@@ -4108,8 +4090,7 @@ Piscine",273589324,Anne,Eysines,Eysines,44.87955,-0.66286,Entire home/apt,117,1,
 37856829,"L'avant-première- 200 m du pont de Pierre, parking",44328011,Ludovic,Bordeaux,La Bastide,44.8432,-0.56172,Entire home/apt,93,5,18,2024-12-30,0.26,3,14,5,33063004248F0
 37870227,Studio Récent tout équipé !,90984932,Brice,Villenave-d'Ornon,Villenave-d'Ornon,44.78172,-0.57194,Entire home/apt,45,1,273,2025-05-30,3.83,3,243,40,
 37872777,Studio atypique dans l'hyper-centre de Bordeaux,163070756,Aïda,Bordeaux,Centre ville (Bordeaux),44.83735,-0.57527,Entire home/apt,,365,4,2020-01-02,0.06,1,0,0,
-37883244,"Appartement Blanquefort 
-3 lits",16276100,Patricia,Blanquefort,Blanquefort,44.90737,-0.64041,Entire home/apt,97,2,20,2024-11-24,0.28,4,359,1,
+37883244,"Appartement Blanquefort 3 lits",16276100,Patricia,Blanquefort,Blanquefort,44.90737,-0.64041,Entire home/apt,97,2,20,2024-11-24,0.28,4,359,1,
 37925887,Maison + jardin,40102408,Marie,Bgles,Bgles,44.79815,-0.56104,Entire home/apt,,1,3,2019-09-04,0.04,1,0,0,
 37961244,Appartement T2 proche Arena et Bordeaux centre,31164450,Adeline,Floirac,Floirac,44.82762,-0.53248,Entire home/apt,,1,42,2024-08-18,0.59,1,0,8,
 37978539,Bienvenue chez moi! Couchage dans mon appartement,44328958,Alexandra,Talence,Talence,44.81646,-0.60359,Private room,30,1,259,2025-06-19,3.65,1,139,27,
@@ -4145,8 +4126,7 @@ Piscine",273589324,Anne,Eysines,Eysines,44.87955,-0.66286,Entire home/apt,117,1,
 38311488,"Chambre agréable, 20mns du stade ou Parc des Expos",132369878,Gaby&Laure,Bassens,Bassens,44.92369,-0.53835,Private room,,1,15,2020-06-27,0.21,1,0,0,
 38314271,T3 : Charmant petit nid douillet jardin privatif!,102452516,Severine,Eysines,Eysines,44.89075,-0.63834,Entire home/apt,50,2,21,2025-03-16,0.31,1,182,7,
 38319429,Appartement T2 dans une résidence calme,166531749,Antoine,Floirac,Floirac,44.84345,-0.52128,Entire home/apt,,10,5,2021-06-12,0.07,1,0,0,
-38336244,"Chambre privée  Saint Genes
-SE et WC privatifs.",229524445,Colette,Talence,Talence,44.81797,-0.58214,Private room,40,3,103,2025-06-21,1.46,1,362,26,335220950356
+38336244,"Chambre privée  Saint Genes SE et WC privatifs.",229524445,Colette,Talence,Talence,44.81797,-0.58214,Private room,40,3,103,2025-06-21,1.46,1,362,26,335220950356
 38356467,Charmant studio Place de la Bourse,59796155,Wendy,Bordeaux,Centre ville (Bordeaux),44.83992,-0.5711,Entire home/apt,,365,9,2020-03-15,0.13,1,0,0,
 38384665,T3 balcon refait à neuf tout équipé,48892293,Lisa,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.8604,-0.58777,Entire home/apt,,2,3,2022-02-18,0.07,1,0,0,3306300496474
 38404962,studio Rayane vue magnifique sur Bordeaux.,164491632,Touria,Cenon,Palmer-Gravires-Cavailles,44.86332,-0.52494,Entire home/apt,54,2,292,2025-06-18,4.84,3,269,42,
@@ -4252,8 +4232,7 @@ SE et WC privatifs.",229524445,Colette,Talence,Talence,44.81797,-0.58214,Private
 39645595,Appartement lumineux quartier Chartrons,264761087,Lucie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.86029,-0.57225,Entire home/apt,,365,1,2019-11-11,0.01,1,0,0,
 39657596,Logement entier lumineux Bordeaux Mérignac,48221509,Maryse,Merignac,Capeyron,44.8464,-0.64029,Entire home/apt,104,3,0,,,1,83,0,
 39658028,Studio,191432946,Anissa,Bouliac,Bouliac,44.82223,-0.50053,Entire home/apt,42,1,23,2025-06-25,11.50,1,301,23,
-39685998,"Triangle d'Or bel appartement 
-2 ch lumineux/calme",135788081,Sophie,Bordeaux,Centre ville (Bordeaux),44.843224,-0.57882,Entire home/apt,148,3,39,2025-06-22,1.03,1,172,5,3306300506167
+39685998,"Triangle d'Or bel appartement 2 ch lumineux/calme",135788081,Sophie,Bordeaux,Centre ville (Bordeaux),44.843224,-0.57882,Entire home/apt,148,3,39,2025-06-22,1.03,1,172,5,3306300506167
 39723030,❤️ Cité du Vin - 3 Chambres Privées Climatisées,29869543,Marc,Bordeaux,Bordeaux Maritime,44.873943,-0.553411,Entire home/apt,93,2,181,2025-06-20,2.67,5,155,64,330630005208E
 39726187,T2 convivial proche de Bordeaux,305333588,Mehdi,Pessac,Le Monteil,44.80011,-0.64319,Entire home/apt,,1,12,2019-12-31,0.17,1,0,0,
 39741379,T2 centre historique de Bordeaux bord de Garonne,76688582,Rodolphe,Bordeaux,Centre ville (Bordeaux),44.84052,-0.56837,Entire home/apt,,365,30,2021-12-06,0.44,1,0,0,33063005967B8
@@ -5104,8 +5083,7 @@ SE et WC privatifs.",229524445,Colette,Talence,Talence,44.81797,-0.58214,Private
 47151110,"Confort & Climatisé, Salle de bain + Kitchenette",17087117,Yves,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.830257,-0.584662,Private room,50,1,338,2025-05-26,7.00,2,147,48,
 47152739,Suite avec terrasse à Bègles,329031599,Elianne,Bgles,Bgles,44.80242,-0.56101,Entire home/apt,50,2,143,2025-06-02,2.61,5,297,18,
 47169885,Studio bordelais en centre-ville,332905161,Josué,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83116,-0.58073,Entire home/apt,,365,17,2021-02-28,0.31,1,0,0,
-47170123,"Bordeaux proche gare barrière Bègles 
-Chez moi",228241930,Sophie,Bordeaux,Bordeaux Sud,44.81346,-0.55886,Entire home/apt,80,4,20,2024-12-01,1.46,1,6,15,33063006468D7
+47170123,"Bordeaux proche gare barrière Bègles Chez moi",228241930,Sophie,Bordeaux,Bordeaux Sud,44.81346,-0.55886,Entire home/apt,80,4,20,2024-12-01,1.46,1,6,15,33063006468D7
 47177495,❤️ Cité du Vin - 2 Chambres Privées Climatisées,29869543,Marc,Bordeaux,Bordeaux Maritime,44.873901,-0.553433,Entire home/apt,81,2,8,2025-04-29,0.15,5,155,1,330630005229A
 47190976,Maisonnette indépendante dans jardin,70183806,Jean-Noël,Villenave-d'Ornon,Villenave-d'Ornon,44.7829,-0.57244,Entire home/apt,90,300,25,2022-09-16,0.46,1,365,0,
 47191370,BDX- MAINTENON,143497562,Laure,Bordeaux,Bordeaux Sud,44.83453,-0.57443,Entire home/apt,,365,64,2022-07-27,1.19,2,0,0,3306300083704
@@ -5267,8 +5245,7 @@ Chez moi",228241930,Sophie,Bordeaux,Bordeaux Sud,44.81346,-0.55886,Entire home/a
 48824010,Burdigala Homes - Appart rue Saige,4310833,Jean-Christophe,Bordeaux,Centre ville (Bordeaux),44.84107,-0.5758,Entire home/apt,100,365,1,2022-10-11,0.03,16,29,0,"Available with a mobility lease only (""bail mobilité"")"
 48825528,Appartement cosy Bordeaux St Augustin,393855725,Elisabeth,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.8324,-0.60983,Private room,75,1,392,2025-06-13,7.65,2,279,77,33063005172AE
 48835520,Appartement spacieux en centre de Bordeaux,72679634,Céline,Bordeaux,Bordeaux Sud,44.83166,-0.57556,Entire home/apt,,365,0,,,1,0,0,
-48876039,"Charmant T4  Talence 
-À proximité de bordeaux",41443051,Carole,Talence,Talence,44.81282,-0.57768,Entire home/apt,95,4,16,2025-03-21,0.35,1,74,4,
+48876039,"Charmant T4  Talence À proximité de bordeaux",41443051,Carole,Talence,Talence,44.81282,-0.57768,Entire home/apt,95,4,16,2025-03-21,0.35,1,74,4,
 48893737,200 m2 Maison de ville Hypercentre Palais Gallien,25800634,Alain,Bordeaux,Centre ville (Bordeaux),44.84576,-0.58276,Entire home/apt,665,2,42,2025-06-15,0.94,1,138,2,3306300811800
 48904595,Le Camper Fun Tiny House!,288873710,Aurelie,Pessac,Verthamon,44.82215,-0.60983,Private room,43,1,326,2025-06-14,6.37,2,99,85,
 48907314,Magnifique appartement Bordeaux Triangle,131423031,Emilie,Bordeaux,Centre ville (Bordeaux),44.84338,-0.57831,Entire home/apt,165,2,33,2025-06-24,1.22,31,208,17,33063005778F0
@@ -5278,8 +5255,7 @@ Chez moi",228241930,Sophie,Bordeaux,Bordeaux Sud,44.81346,-0.55886,Entire home/a
 48948718,Appartement Bordeaux centre,210555201,Sylvain,Bordeaux,Bordeaux Sud,44.82857,-0.57603,Entire home/apt,,28,7,2025-01-02,0.15,5,0,1,3306300293873
 48951232,"Chambre calme a 3min tram A,10 min centre Bordeaux",372132568,Rumyanka,Cenon,Gambetta-Mairie-Lissandre,44.86007,-0.53413,Private room,,1,33,2024-09-14,0.74,7,0,1,
 48955639,T2 Bordeaux/5min Centre Historique/Parfait Etat,394847065,Jeremy,Bordeaux,Nansouty - Saint Gens,44.82142,-0.57908,Entire home/apt,,365,5,2021-08-14,0.10,1,270,0,
-48958508,"Appartement T2 proche Grand Théâtre.
-Idéal couple",9342676,Pomme,Bordeaux,Centre ville (Bordeaux),44.84207,-0.57385,Entire home/apt,,30,9,2021-08-31,0.18,1,0,0,"Available with a mobility lease only (""bail mobilité"")"
+48958508,"Appartement T2 proche Grand Théâtre. Idéal couple",9342676,Pomme,Bordeaux,Centre ville (Bordeaux),44.84207,-0.57385,Entire home/apt,,30,9,2021-08-31,0.18,1,0,0,"Available with a mobility lease only (""bail mobilité"")"
 48966803,Belle maison à 10 min du centre de Bordeaux,394935958,François,Bordeaux,La Bastide,44.85351,-0.54038,Entire home/apt,,1,17,2021-09-01,0.33,1,0,0,3306300489482
 48971315,Grand studio Bordeaux avec terrasse et jardin,136136,Fabrice,Bgles,Bgles,44.81099,-0.56713,Entire home/apt,46,2,105,2025-06-06,2.22,3,340,36,
 48971427,"Grand studio  proche Bordeaux, Médoc et océan",148765134,Laurence,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.90996,-0.76655,Entire home/apt,54,2,42,2025-06-20,0.83,3,52,5,
@@ -5299,8 +5275,7 @@ Idéal couple",9342676,Pomme,Bordeaux,Centre ville (Bordeaux),44.84207,-0.57385,
 49134667,Appartement Centre ville de Bordeaux - St Michel,24231962,Mickaël,Bordeaux,Bordeaux Sud,44.83398,-0.56716,Entire home/apt,52,30,20,2021-08-21,0.40,1,364,0,33063012763D4
 49140645,Maison calme avec 3 chambres + piscine,134100238,Stéphane,Gradignan,Gradignan,44.77533,-0.59524,Entire home/apt,,7,11,2024-08-24,0.23,1,12,3,
 49142655,Chambre dans bel appartement avec vue sur Bordeaux,35321788,Thomas,Merignac,La Glacire,44.83339,-0.62719,Private room,40,3,23,2022-09-08,0.46,1,25,0,
-49153992,"APPARTEMENT 60m2 LUMINEUX CHARTRONS 
-Quai/tram",91435971,Julia,Bordeaux,Bordeaux Maritime,44.85648,-0.56194,Entire home/apt,,365,0,,,1,0,0,
+49153992,"APPARTEMENT 60m2 LUMINEUX CHARTRONS Quai/tram",91435971,Julia,Bordeaux,Bordeaux Maritime,44.85648,-0.56194,Entire home/apt,,365,0,,,1,0,0,
 49165939,"Maison T2, fac, tram, jardin, location long terme",10432342,Adriana,Talence,Talence,44.80625,-0.5947,Entire home/apt,45,7,17,2025-03-29,0.35,1,177,6,
 49170976,studio avec véranda sur jardin,148765134,Laurence,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.91079,-0.76446,Entire home/apt,,2,51,2024-09-11,1.01,3,3,4,
 49222805,Chambre claire et lumineuse,74555121,Stephanie,Ambars-et-Lagrave,Ambars-et-Lagrave,44.92445,-0.50469,Private room,29,2,7,2024-10-22,0.14,3,180,3,
@@ -5314,8 +5289,7 @@ Quai/tram",91435971,Julia,Bordeaux,Bordeaux Maritime,44.85648,-0.56194,Entire ho
 49269824,Chambre calme et climatisée près de la gare,370707652,Corinne,Bordeaux,Bordeaux Sud,44.81815,-0.56347,Private room,38,1,56,2025-06-21,1.11,1,60,9,
 49269849,"Charming T3 in Caudéran, peaceful setting",38265139,Emilie,Bordeaux,Caudran,44.84788035789824,-0.619630209405497,Entire home/apt,112,2,38,2025-06-15,1.66,5,23,23,330630102565C
 49283819,Maison de ville avec jardin,69315956,Alice,Bordeaux,La Bastide,44.852001,-0.539428,Entire home/apt,,2,0,,,1,0,0,3306300733126
-49299301,"Studio pierre ultra confort tram
-D Fondaudege",3735338,Julie,Bordeaux,Centre ville (Bordeaux),44.85147,-0.58974,Entire home/apt,44,30,6,2024-12-14,0.13,1,246,2,"Available with a mobility lease only (""bail mobilité"")"
+49299301,"Studio pierre ultra confort tram D Fondaudege",3735338,Julie,Bordeaux,Centre ville (Bordeaux),44.85147,-0.58974,Entire home/apt,44,30,6,2024-12-14,0.13,1,246,2,"Available with a mobility lease only (""bail mobilité"")"
 49338795,Guest house + piscine 30min Bordeaux et océan,96705406,Johan,Saint-Aubin-de-Mdoc,Saint-Aubin-de-Mdoc,44.92336,-0.73753,Entire home/apt,45,2,70,2025-06-09,1.42,1,263,4,
 49346880,2chambres+PDJ+CLIM GARE+CALME+PARKING velo voiture,205625126,Francois,Bordeaux,Bordeaux Sud,44.81751,-0.55044,Private room,,1,8,2023-07-11,0.16,10,0,0,33063002299BF
 49360174,Nemea Le Stadium - Long séjour Studio,396056950,Stéphanie,Merignac,Beutre,44.81857,-0.67917,Private room,24,90,0,,,1,358,0,
@@ -5457,8 +5431,7 @@ D Fondaudege",3735338,Julie,Bordeaux,Centre ville (Bordeaux),44.85147,-0.58974,E
 50188097,Grand T2 50 m2 avec terrasse,405058698,Antoine,Bordeaux,Bordeaux Maritime,44.85878,-0.56168,Entire home/apt,61,3,15,2024-05-13,0.31,1,29,0,3306300565667
 50188213,Bordeaux centre : superbe appartement,361072574,Maylis,Bordeaux,Centre ville (Bordeaux),44.83682632446289,-0.5673419833183289,Entire home/apt,82,3,22,2024-08-28,0.46,1,59,2,33063005768B4
 50204690,Maisonnette Bègles au calme proche gare Bordeaux,405212092,Max,Bgles,Bgles,44.81085,-0.56347,Entire home/apt,56,2,152,2025-05-30,3.11,1,363,27,
-50212612,"Appartement Bordeaux 
- ""Jardin de la Béchade""",60233817,Sebastien,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82589,-0.5976,Entire home/apt,160,1,47,2024-12-29,0.96,1,299,2,330630050491F
+50212612,"Appartement Bordeaux ""Jardin de la Béchade""",60233817,Sebastien,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82589,-0.5976,Entire home/apt,160,1,47,2024-12-29,0.96,1,299,2,330630050491F
 50213562,19th century Property in the city center.,4035766,Helen,Bordeaux,Centre ville (Bordeaux),44.83888,-0.57183,Entire home/apt,120,2,15,2023-06-18,0.32,1,365,0,3306300197002
 50218778,Agréable maison de ville avec petit jardin.,57717908,Julia,Bgles,Bgles,44.81186,-0.56323,Entire home/apt,72,7,8,2024-08-27,0.22,1,76,2,
 50220800,Talence : appartement chic et cosy,53469271,Belinda,Talence,Talence,44.80574,-0.59304,Entire home/apt,,3,8,2021-08-13,0.16,1,0,0,
@@ -5490,8 +5463,7 @@ D Fondaudege",3735338,Julie,Bordeaux,Centre ville (Bordeaux),44.85147,-0.58974,E
 50302653,Bel appartement design tout confort (Parking Gratuit) à 10 minutes de Bordeaux,42620124,Thierry,Cenon,Palmer-Gravires-Cavailles,44.857471,-0.526777,Entire home/apt,52,2,67,2025-06-02,1.39,3,322,17,
 50303843,Oasis de douceur à Saint-Michel (bail mobilité),245749214,Laure,Bordeaux,Bordeaux Sud,44.83392,-0.56887,Entire home/apt,38,30,9,2025-05-23,0.18,1,158,3,"Available with a mobility lease only (""bail mobilité"")"
 50305532,Joli cottage avec jardin et terrasse privative,406178158,Clarisse,Merignac,Beutre,44.80718,-0.70531,Entire home/apt,89,4,42,2025-04-16,0.86,1,297,5,
-50306279,"Appartement Bordeaux Cenon, 
-Parking gratuit",100746378,Frederick,Cenon,Palmer-Gravires-Cavailles,44.85709,-0.52486,Entire home/apt,60,2,76,2025-05-18,1.55,2,334,14,0000
+50306279,"Appartement Bordeaux Cenon, Parking gratuit",100746378,Frederick,Cenon,Palmer-Gravires-Cavailles,44.85709,-0.52486,Entire home/apt,60,2,76,2025-05-18,1.55,2,334,14,0000
 50306709,TALENCE Studio pied du tram Bordeaux 10',29375765,Caroline,Talence,Talence,44.8162,-0.58775,Entire home/apt,,3,7,2024-05-12,0.15,1,0,0,
 50306937,Cottage Cosy neuf,141204789,Ozcan,Pessac,Arago-La Chataigneraie,44.79047,-0.64451,Entire home/apt,55,2,45,2025-06-20,0.92,5,362,24,
 50315278,Appartement de charme au centre de Bordeaux,43286462,Hélène,Bordeaux,Centre ville (Bordeaux),44.83761,-0.5687,Entire home/apt,,2,12,2021-08-17,0.25,1,0,0,330630058473B
@@ -5564,8 +5536,7 @@ Parking gratuit",100746378,Frederick,Cenon,Palmer-Gravires-Cavailles,44.85709,-0
 50613142,Bordeaux: super T3 fraichement rénové au Chartrons,408923574,David,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85803,-0.57153,Entire home/apt,59,30,2,2025-05-31,0.21,1,81,2,"Available with a mobility lease only (""bail mobilité"")"
 50614180,Maison chaleureuse (a 10’ de la gare) avec piscine,56839255,Nathalie,Bordeaux,Nansouty - Saint Gens,44.82107,-0.57152,Entire home/apt,195,2,18,2025-06-01,0.38,2,188,6,330630060033C
 50617561,Studio cosy en plein centre ville,37958135,Félix,Bordeaux,Centre ville (Bordeaux),44.84442,-0.58212,Entire home/apt,,3,20,2024-08-30,0.42,1,0,2,330630060831E
-50626023,"CHALET COSY 
-à l'orée du bois",409041701,Manon,Martignas-sur-Jalle,Martignas-sur-Jalle,44.8474,-0.79784,Entire home/apt,58,2,53,2025-05-17,1.10,2,34,1,290224
+50626023,"CHALET COSY à l'orée du bois",409041701,Manon,Martignas-sur-Jalle,Martignas-sur-Jalle,44.8474,-0.79784,Entire home/apt,58,2,53,2025-05-17,1.10,2,34,1,290224
 50627203,Magnifique appartement T3 au coeur de Bordeaux,16802207,Benjamin,Bordeaux,Centre ville (Bordeaux),44.8394,-0.58268,Entire home/apt,107,2,273,2025-06-05,5.63,2,271,57,3306300600548
 50628142,Magnifique appartement T2 au coeur de Bordeaux,16802207,Benjamin,Bordeaux,Centre ville (Bordeaux),44.83922,-0.58307,Entire home/apt,87,2,215,2025-04-29,4.42,2,301,38,330630060064E
 50629198,Maison sur les hauteurs de Bordeaux,2280308,Celine,Cenon,Palmer-Gravires-Cavailles,44.84964,-0.52952,Entire home/apt,131,2,12,2025-01-02,0.25,1,178,2,
@@ -5585,8 +5556,7 @@ Parking gratuit",100746378,Frederick,Cenon,Palmer-Gravires-Cavailles,44.85709,-0
 50714596,Maison mitoyenne proche Bordeaux 82m2 avec jardin,3957077,Vanessa,Cenon,Plaisance-Loret-Maregue,44.84935,-0.51741,Entire home/apt,147,3,3,2024-12-27,0.13,1,47,1,
 50716096,"Studio 3min Victoire, résidence sécurisée parking",255763733,Grégoire,Bordeaux,Nansouty - Saint Gens,44.82713,-0.57654,Entire home/apt,53,365,8,2021-09-27,0.17,1,364,0,1234567891077
 50717870,❤ Mon studio premium Bordeaux Centre ❤,464255193,Bania,Bordeaux,Centre ville (Bordeaux),44.83738,-0.5684,Entire home/apt,54,2,245,2025-06-11,5.08,6,318,53,3306300604227
-50719699,"Chambre à 10 min du centre-ville de
- Bordeaux",174582543,Nicolasa,Le Bouscat,Le Bouscat,44.86752,-0.57666,Private room,43,2,96,2025-06-16,2.65,1,89,3,
+50719699,"Chambre à 10 min du centre-ville de Bordeaux",174582543,Nicolasa,Le Bouscat,Le Bouscat,44.86752,-0.57666,Private room,43,2,96,2025-06-16,2.65,1,89,3,
 50722991,BORDEAUX : APPT DE CHARME AU COEUR DES CHARTRONS,41536920,Victor,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85114,-0.57152,Entire home/apt,,365,14,2022-11-20,0.29,1,0,0,3306300604745
 50723628,Appartement cosy quartier Grand Théâtre,14975023,Brigitte,Bordeaux,Centre ville (Bordeaux),44.840317,-0.573704,Entire home/apt,98,4,45,2025-05-23,1.00,1,163,10,33063003258FA
 50724620,Charmante maisonnette près de Bordeaux,147883229,Marine,Ambars-et-Lagrave,Ambars-et-Lagrave,44.94091,-0.50265,Entire home/apt,62,2,9,2025-06-15,0.20,1,32,2,
@@ -5628,8 +5598,7 @@ Parking gratuit",100746378,Frederick,Cenon,Palmer-Gravires-Cavailles,44.85709,-0
 50905994,Studio twin-beds  - Montempô Bordeaux,409658231,Montempô Bordeaux,Bordeaux,Bordeaux Maritime,44.86898,-0.56508,Entire home/apt,92,1,471,2025-06-23,9.80,2,310,118,Exempt - hotel-type listing
 50907553,"Chalet Baron, à 15 min de Bordeaux",13879875,Capucine,Lormont,Lormont,44.8767,-0.53152,Entire home/apt,1511,2,36,2025-06-22,0.76,3,248,7,
 50908680,Superbe appartement climatisé près Grand Théatre,329281259,Noemie,Bordeaux,Centre ville (Bordeaux),44.84087371826172,-0.5734080076217651,Entire home/apt,365,2,36,2025-05-31,0.83,8,339,6,3306300609772
-50912686,"Studio climatisé tout équipé 
-avec  jardinet",309719418,David,Merignac,Chemin Long,44.81951904296875,-0.668507993221283,Entire home/apt,55,2,143,2025-06-15,2.98,2,360,28,
+50912686,"Studio climatisé tout équipé avec  jardinet",309719418,David,Merignac,Chemin Long,44.81951904296875,-0.668507993221283,Entire home/apt,55,2,143,2025-06-15,2.98,2,360,28,
 50918294,Guest house avec piscine/clim/ terrasse,55023897,Elise,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.89645,-0.72978,Entire home/apt,58,2,77,2025-05-18,1.67,1,5,12,
 50919273,Beau T2 meublé au calme avec jardin,139257058,Frederic,Bouliac,Bouliac,44.82422,-0.48977,Entire home/apt,68,2,12,2024-09-08,0.25,2,317,1,
 50919595,Belle maison avec piscine privée à Bordeaux Bègles,18000203,Lionel,Bgles,Bgles,44.81049,-0.56272,Entire home/apt,,7,4,2022-08-10,0.08,1,0,0,
@@ -5691,8 +5660,7 @@ avec  jardinet",309719418,David,Merignac,Chemin Long,44.81951904296875,-0.668507
 51219958,Appartement au cœur de St Michel,252858575,Jordi,Bordeaux,Bordeaux Sud,44.83368,-0.56327,Entire home/apt,112,2,94,2025-06-13,1.98,1,260,27,3306300633300
 51221535,cosy centre vélo & massage,414649558,Audrey,Bordeaux,Bordeaux Sud,44.832515716552734,-0.5629420280456543,Private room,47,3,138,2025-06-09,3.01,1,362,28,3306300664575
 51223266,chambre privée dans un jolie appartement.,286039237,Thomas,Bordeaux,Bordeaux Maritime,44.86229,-0.55761,Private room,,2,19,2023-10-06,0.53,1,0,0,
-51232461,"Grande maison 143 M+3ch
-8 MN à Bordeaux +5 MN gare de cenon",313103384,Viengxay,Cenon,Gambetta-Mairie-Lissandre,44.85121,-0.53582,Entire home/apt,120,3,72,2025-06-15,1.94,1,361,21,
+51232461,"Grande maison 143 M+3ch 8 MN à Bordeaux +5 MN gare de cenon",313103384,Viengxay,Cenon,Gambetta-Mairie-Lissandre,44.85121,-0.53582,Entire home/apt,120,3,72,2025-06-15,1.94,1,361,21,
 51238269,BELLE CHAMBRE PRIVATIVE AU COEUR DES CHARTRONS,174915326,Fabienne,Bordeaux,Bordeaux Maritime,44.86426,-0.55752,Private room,48,3,30,2025-06-19,0.64,1,271,11,
 51246597,Chambre dans  appartement Bordeaux Triangle d'or,25574966,Helene,Bordeaux,Centre ville (Bordeaux),44.84309,-0.57909,Private room,38,4,9,2025-06-11,0.40,1,2,5,
 51259742,Maison de ville 3 pièces dans impasse au calme,17991587,Mathieu,Bgles,Bgles,44.80993,-0.54905,Entire home/apt,,3,0,,,1,0,0,
@@ -5946,8 +5914,7 @@ avec  jardinet",309719418,David,Merignac,Chemin Long,44.81951904296875,-0.668507
 53335781,PESSAC Centre: agréable maison de ville 2 chambres,234488811,Canelle Et Christophe,Pessac,Nos,44.80962,-0.63382,Entire home/apt,,7,5,2024-09-09,0.12,1,336,1,
 53336089,Grande maison avec piscine 4ch Bordeaux Le Bouscat,55014966,Alice,Le Bouscat,Le Bouscat,44.8653928,-0.5811104,Entire home/apt,329,5,1,2023-07-09,0.04,1,175,0,
 53338832,Échoppe bordelaise avec espace extérieur et garage,55014953,Hugues,Bordeaux,Bordeaux Sud,44.8246,-0.56127,Entire home/apt,,2,22,2024-05-12,0.59,1,0,0,3306300732608
-53338865,"Climatisé avec 3 lits 
-Salle de Bain+ Kitchenette",17087117,Yves,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.830257,-0.584662,Private room,,1,351,2025-06-05,8.10,2,152,72,
+53338865,"Climatisé avec 3 lits Salle de Bain+ Kitchenette",17087117,Yves,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.830257,-0.584662,Private room,,1,351,2025-06-05,8.10,2,152,72,
 53340944,Superbe appartement avec jardin et piscine privé,431878173,Jean-Christophe,Merignac,Centre ville (Merignac),44.84391,-0.662,Entire home/apt,300,2,0,,,1,358,0,
 53342457,T3 Saint Augustin - proche centre,395815242,Nicolas,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83569,-0.60586,Entire home/apt,,2,38,2022-08-29,0.88,1,0,0,3306300690781
 53348779,Maison contemporaine Pessac,42024505,Claudien,Pessac,Magonty,44.79225,-0.69696,Entire home/apt,230,2,2,2023-08-15,0.08,1,333,0,
@@ -6131,8 +6098,7 @@ Salle de Bain+ Kitchenette",17087117,Yves,Bordeaux,Saint Augustin - Tauzin - Alp
 557929487272537921,Loft cosy & lumineux,31705290,Naïs,Bordeaux,Nansouty - Saint Gens,44.82508,-0.5768,Entire home/apt,80,10,18,2024-08-25,0.44,1,0,3,3306300716901
 557984881822925007,"Appartement avec balcon, proche marché et gare",31168548,Romuald,Bordeaux,Bordeaux Sud,44.826565,-0.564849,Entire home/apt,,3,15,2024-11-11,0.37,1,0,2,330630071394C
 558339123485340845,Grand T2 en plein cœur de Bordeaux,16013590,Morgane,Bordeaux,Bordeaux Sud,44.8312,-0.56884,Entire home/apt,,365,68,2024-08-25,1.69,1,0,6,330630072415D
-558406251156038644,"Bordeaux centre à 2 pas.
-studio Lumineux",45792008,Sylvie,Bordeaux,La Bastide,44.83983,-0.55261,Entire home/apt,52,2,106,2025-06-11,2.66,2,338,24,3306300591479
+558406251156038644,"Bordeaux centre à 2 pas. studio Lumineux",45792008,Sylvie,Bordeaux,La Bastide,44.83983,-0.55261,Entire home/apt,52,2,106,2025-06-11,2.66,2,338,24,3306300591479
 558708965631336642,Chambre individuelle dans une maison résidentielle,121177657,Isabelle,Merignac,Chemin Long,44.81124,-0.66253,Private room,47,1,11,2024-08-25,0.29,6,267,1,
 559138357746765953,La maison de Cécile,58316654,Cecile,Martignas-sur-Jalle,Martignas-sur-Jalle,44.84691,-0.78721,Entire home/apt,150,6,1,2022-06-26,0.03,3,358,0,
 559315886628934423,Bordeaux Chéri -mignon apt en plein centre ville,266667700,Louis,Bordeaux,Centre ville (Bordeaux),44.83833,-0.56837,Entire home/apt,114,2,19,2024-11-11,0.47,1,150,2,3306300717525
@@ -6220,9 +6186,7 @@ studio Lumineux",45792008,Sylvie,Bordeaux,La Bastide,44.83983,-0.55261,Entire ho
 580494741147397114,Appartement60m2 en résidence avec parking gratuit,259268233,Zoëlle,Bordeaux,Caudran,44.862377,-0.62595,Entire home/apt,77,3,9,2023-09-11,0.23,1,331,0,3306300135277
 581153856591675195,Chambre agréable et lumineuse  dans une maison,112654440,Carole,Gradignan,Gradignan,44.76418,-0.59774,Private room,40,1,15,2025-03-18,0.39,1,343,7,
 581184395966461111,Beau T3 duplex,30917522,Cécile,Bordeaux,Bordeaux Maritime,44.86239340991214,-0.5652691210455355,Entire home/apt,90,1,5,2025-04-20,0.46,2,359,5,3306301210482
-581552205399637541,"Maison au calme
-Tram à 150m
-Gare St-Jean à 10min !",28952523,Mathieu,Bgles,Bgles,44.808975,-0.553207,Entire home/apt,57,3,20,2025-06-22,0.50,1,64,5,
+581552205399637541,"Maison au calme Tram à 150m Gare St-Jean à 10min !",28952523,Mathieu,Bgles,Bgles,44.808975,-0.553207,Entire home/apt,57,3,20,2025-06-22,0.50,1,64,5,
 581630391965529870,"Maison de Charme, calme, 2 pas du Parc Bordelais",23796060,Pierre,Bordeaux,Caudran,44.85664,-0.61233,Entire home/apt,,3,0,,,1,0,0,3306300730171
 581724690705882183,Studio cosy,52433089,Laurine,Bordeaux,Bordeaux Maritime,44.85735,-0.56297,Entire home/apt,,365,9,2022-06-24,0.23,1,88,0,33063007297AE
 581908452965832762,Chambre charmante dans maison en pierre,57722107,Maëlle,Bgles,Bgles,44.80751,-0.56044,Entire home/apt,50,1,20,2024-10-27,0.51,1,150,3,
@@ -6275,8 +6239,7 @@ Gare St-Jean à 10min !",28952523,Mathieu,Bgles,Bgles,44.808975,-0.553207,Entire
 594159749155637598,Chambre avec entrée privée et salle de bain,43058560,Isabelle,Villenave-d'Ornon,Villenave-d'Ornon,44.773739,-0.536371,Private room,39,1,116,2025-04-18,3.03,1,29,16,
 594169755175354358,Agréable T4 avec parking et 200m2 de jardin,451983903,Émilie,Pessac,Arago-La Chataigneraie,44.796764,-0.639168,Entire home/apt,,3,1,2022-08-19,0.03,1,0,0,
 594251387164605936,Chambre privée quartier Jardin Public,359165680,Clémence,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85345,-0.57964,Private room,44,2,21,2024-10-18,0.82,7,288,8,
-594562503720109364,"Chambre Bordeaux-Cenon
-ivranaph",452059263,Davy,Cenon,Gambetta-Mairie-Lissandre,44.8559429,-0.5329275,Private room,37,1,237,2025-06-25,6.52,2,258,68,
+594562503720109364,"Chambre Bordeaux-Cenon ivranaph",452059263,Davy,Cenon,Gambetta-Mairie-Lissandre,44.8559429,-0.5329275,Private room,37,1,237,2025-06-25,6.52,2,258,68,
 594707279534711435,Adorable Guest house à Bordeaux,422658767,Catherine,Bordeaux,Caudran,44.845738356742665,-0.6101922686151998,Entire home/apt,48,3,0,,,1,360,0,3306300740488
 594785005918512905,Chambre(3) calme avec clim à l'étage dans maison,451647569,Yvelise,Merignac,Centre ville (Merignac),44.8461,-0.64995,Private room,40,1,76,2025-06-12,1.94,2,63,4,
 594842623284590879,Superbe appartement dans ancien Chai.,10435530,Joel,Bordeaux,Bordeaux Maritime,44.868561,-0.549619,Entire home/apt,,5,19,2022-10-01,0.50,1,0,0,33063005876E9
@@ -6353,8 +6316,7 @@ ivranaph",452059263,Davy,Cenon,Gambetta-Mairie-Lissandre,44.8559429,-0.5329275,P
 609249983641180451,2. Maison au calme propre et proche centre ville,102011720,François,Bordeaux,Bordeaux Maritime,44.878822,-0.544423,Private room,,4,33,2025-02-15,0.86,2,0,5,
 609250640848280521,Appartement résidentiel tout confort,455168112,Peggy,Bordeaux,Bordeaux Sud,44.82027,-0.55153,Entire home/apt,,365,0,,,1,365,0,330630075281E
 609822812783435739,Villa avec piscine,159856875,Stephane,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.88528,-0.69065,Entire home/apt,,7,7,2023-08-20,0.19,1,4,0,
-609884915321772172,"120 m tram A /gare/bordeaux/aeroport/
-Maison calme",320764944,Julie,Cenon,Gambetta-Mairie-Lissandre,44.85872,-0.53229,Entire home/apt,,2,165,2025-06-21,4.40,2,313,50,2022-33119-005
+609884915321772172,"120 m tram A /gare/bordeaux/aeroport/Maison calme",320764944,Julie,Cenon,Gambetta-Mairie-Lissandre,44.85872,-0.53229,Entire home/apt,,2,165,2025-06-21,4.40,2,313,50,2022-33119-005
 609893685481889529,"SUITE, crêpes, clim, sdb privée, terrasse 8mn gare",205625126,Francois,Bordeaux,Bordeaux Sud,44.81959,-0.5499,Private room,44,1,201,2025-06-05,5.55,10,115,104,
 609960230915082265,Chambre individuelle lit 160 dans agréable maison,28215582,Patricia,Talence,Talence,44.7998,-0.59368,Private room,45,1,24,2025-06-18,0.62,1,116,7,
 610018561678326277,Maison cosy de plain pied   proche de tout,100882837,Sonia,Merignac,Arlac,44.823,-0.61947,Entire home/apt,28,1,24,2023-09-10,0.66,1,281,0,
@@ -6687,8 +6649,7 @@ Maison calme",320764944,Julie,Cenon,Gambetta-Mairie-Lissandre,44.85872,-0.53229,
 656294495378791155,Bel appartement dans quartier calme,80389328,Tom,Bgles,Bgles,44.8175325844674,-0.543669384655765,Entire home/apt,32,21,10,2025-01-01,0.64,1,36,4,
 656479042045270791,Chambre privée,256744159,Laura,Le Taillan-Mdoc,Le Taillan-Mdoc,44.90985,-0.69814,Private room,70,1,1,2024-08-18,0.10,2,364,1,
 656481364729425968,Maison chaleureuse avec piscine,256744159,Laura,Le Taillan-Mdoc,Le Taillan-Mdoc,44.91061,-0.69788,Entire home/apt,110,3,29,2024-08-10,1.01,2,338,4,
-656488419485336536,"Charmant lumineux apt. 
-Bright apt. with character",206523900,Claire,Bordeaux,Centre ville (Bordeaux),44.84188,-0.58676,Entire home/apt,,2,6,2022-12-29,0.17,1,0,0,33063008005AC
+656488419485336536,"Charmant lumineux apt. Bright apt. with character",206523900,Claire,Bordeaux,Centre ville (Bordeaux),44.84188,-0.58676,Entire home/apt,,2,6,2022-12-29,0.17,1,0,0,33063008005AC
 656504074266104248,Logement Bordeaux Centre 100 m Jardin Public,465892614,Elisabeth,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.84763299999999,-0.5810014,Private room,69,2,128,2025-06-15,3.58,1,278,38,
 656584127249085447,Magnifique villa piscine chauffée Bordeaux,5864286,Julien,Talence,Talence,44.82261,-0.5875,Entire home/apt,315,6,8,2024-08-17,0.23,1,330,3,
 657008210683903835,Belle maison familiale avec piscine,26660509,Florence,Eysines,Eysines,44.86472424745027,-0.6347353756427765,Entire home/apt,,7,1,2022-07-30,0.03,1,1,0,
@@ -6706,8 +6667,7 @@ Bright apt. with character",206523900,Claire,Bordeaux,Centre ville (Bordeaux),44
 657917555480199425,Chambre privée avec salle d'eau individuelle,125939433,Vincent,Pessac,Chiquet-Fontaudin,44.8021897,-0.6214343,Private room,28,4,26,2025-06-20,0.71,12,349,9,
 657995463802849518,Agréable Maison au calme absolu avec piscine,41300757,Caroline,Le Bouscat,Le Bouscat,44.8593,-0.60171,Entire home/apt,198,5,3,2023-07-22,0.08,1,175,0,
 658321894712955705,Appartement T2 à Gradignan près de Bordeaux,463351962,Sabine,Gradignan,Gradignan,44.78139,-0.60934,Entire home/apt,,1,2,2022-08-31,0.05,3,0,0,
-658624955710614944,"Appartement 
-lumineux proche Bordeaux, vue dégagée",111977544,Marjorie,Bgles,Bgles,44.79841,-0.5455,Entire home/apt,70,5,9,2025-06-20,0.26,1,39,6,
+658624955710614944,"Appartement lumineux proche Bordeaux, vue dégagée",111977544,Marjorie,Bgles,Bgles,44.79841,-0.5455,Entire home/apt,70,5,9,2025-06-20,0.26,1,39,6,
 658716567835651387,Agréable maison de ville avec petit jardin .,139235040,Malika,Lormont,Lormont,44.87548,-0.52309,Entire home/apt,,2,0,,,1,0,0,
 659190412407331932,Bordeaux. Chambre dans un bel appartement,166911285,Abdeljalil,Bordeaux,Nansouty - Saint Gens,44.81758,-0.57409,Private room,49,1,8,2023-09-12,0.23,1,365,0,
 659235894325247621,Bordeaux cauderan: charmante échoppe bordelaise,135360896,Jessica,Bordeaux,Caudran,44.8509,-0.62059,Entire home/apt,70,3,61,2025-06-18,1.80,1,85,32,3306300832534
@@ -6715,8 +6675,7 @@ lumineux proche Bordeaux, vue dégagée",111977544,Marjorie,Bgles,Bgles,44.79841
 659329328974587646,Maison chaleureuse du sud avec jardin paysager,86924456,José,Merignac,Beaudsert,44.84222,-0.73397,Entire home/apt,360,2,68,2025-06-15,1.90,1,293,22,
 659367892680226744,Agréable maison de ville avec piscine,39367116,Thomas,Bordeaux,La Bastide,44.839615647417084,-0.5457477994750959,Entire home/apt,327,3,45,2025-06-02,1.25,1,124,14,3306300803979
 659436274163574540,Appartement lumineux et cosy,63398614,Nathalie,Cenon,Gambetta-Mairie-Lissandre,44.8474739,-0.5348663,Entire home/apt,,3,4,2022-08-21,0.11,1,0,0,
-659771130422479359,"Péniche Quasar✨⚓💚
-Le paradis c'est ici !",165552635,Océane,Bordeaux,Bordeaux Maritime,44.86724835214142,-0.5561067536473274,Entire home/apt,72,2,29,2025-06-09,0.81,1,48,5,330630080459D
+659771130422479359,"Péniche Quasar✨⚓💚 Le paradis c'est ici !",165552635,Océane,Bordeaux,Bordeaux Maritime,44.86724835214142,-0.5561067536473274,Entire home/apt,72,2,29,2025-06-09,0.81,1,48,5,330630080459D
 659858183744623904,Maisonnette bordelaise indépendante accès privée,99973639,Pierre,Bordeaux,Bordeaux Sud,44.82588,-0.56341,Entire home/apt,68,3,97,2025-06-03,2.77,1,334,23,330630082335F
 659886041207984507,Maison de ville à Bordeaux Bastide,125989437,Claire,Bordeaux,La Bastide,44.83977,-0.54524,Entire home/apt,58,2,2,2024-08-17,0.15,1,30,1,330630082703E
 660003609498876907,Maison cosy à deux pas de Bordeaux,466733688,Arnaud,Pessac,Brivazac-Candau,44.80715,-0.61294,Entire home/apt,100,5,3,2023-08-13,0.09,1,76,0,
@@ -6728,8 +6687,7 @@ Le paradis c'est ici !",165552635,Océane,Bordeaux,Bordeaux Maritime,44.86724835
 660698262848242387,CHARMANT T2 EQUIPE AU COEUR D'UN QUARTIER VIVANT,55250204,Tiffany,Bordeaux,Bordeaux Sud,44.826865080326456,-0.5673043057322502,Entire home/apt,87,1,125,2025-06-07,3.51,2,45,46,33063002815E3
 660794776683057382,Studio cosy filet et jardin à 10 min de BORDEAUX,378367907,Moa,Artigues-Prs-Bordeaux,Artigues-Prs-Bordeaux,44.85829,-0.49171,Entire home/apt,65,2,97,2025-05-07,2.70,2,315,30,
 660960337812862210,Appartement calme avec terrasse hors résidence,466631747,Laura,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.89398689999999,-0.7288722999999999,Entire home/apt,,2,21,2023-10-16,0.61,1,0,0,
-661057254240428831,"Chambre Bordeaux-Cenon
-tahinamala",452059263,Davy,Cenon,Gambetta-Mairie-Lissandre,44.85488,-0.53374,Private room,38,1,289,2025-06-22,8.03,2,259,88,
+661057254240428831,"Chambre Bordeaux-Cenon tahinamala",452059263,Davy,Cenon,Gambetta-Mairie-Lissandre,44.85488,-0.53374,Private room,38,1,289,2025-06-22,8.03,2,259,88,
 661310962023353480,"Un cocon au calme, en plein cœur de Bordeaux",19971668,Pierre,Bordeaux,Centre ville (Bordeaux),44.83639,-0.56699,Entire home/apt,89,3,56,2025-05-25,1.56,1,362,13,33063008055D9
 661333737432764359,Charmant petit studio 5mn Bdx centre,757822,Anissa,Bordeaux,Nansouty - Saint Gens,44.82401176098526,-0.5867061794915173,Entire home/apt,37,3,14,2025-06-08,0.56,1,80,7,
 661508114943572482,"Via Caudéran, chambre privée",37543187,Damien,Bordeaux,Caudran,44.85972,-0.6273,Private room,,2,5,2024-02-15,0.25,1,0,0,
@@ -6798,8 +6756,7 @@ tahinamala",452059263,Davy,Cenon,Gambetta-Mairie-Lissandre,44.85488,-0.53374,Pri
 668562590132816538,Échoppe proche de Bordeaux,27413189,Camille,Bgles,Bgles,44.81052,-0.56684,Entire home/apt,81,5,2,2024-08-17,0.09,1,15,1,
 668629632484174327,Chambre climatisée,468846393,Huor,Merignac,La Glacire,44.8346,-0.62491,Private room,63,3,0,,,1,88,0,
 668712154423022323,❤️Villa climatisée 10/12 pers. #Piscine #Jardin,271109719,Leslie & Xavier,Pessac,Le Monteil,44.80971,-0.66747,Entire home/apt,,4,5,2024-08-17,0.14,2,0,2,
-668726577959658280,"Agréable logement,
-espace arboré, parking gratuit",4906481,Nadine,Ambars-et-Lagrave,Ambars-et-Lagrave,44.951205217325885,-0.4883648500787885,Entire home/apt,65,2,9,2024-10-02,0.25,1,362,2,
+668726577959658280,"Agréable logement, espace arboré, parking gratuit",4906481,Nadine,Ambars-et-Lagrave,Ambars-et-Lagrave,44.951205217325885,-0.4883648500787885,Entire home/apt,65,2,9,2024-10-02,0.25,1,362,2,
 668802941379377120,Apartment Garden-Terrace Free Parking Tram B,431718686,Florian,Pessac,Arago-La Chataigneraie,44.78814,-0.65492,Entire home/apt,66,2,10,2025-06-03,0.39,16,251,7,
 668844036042129781,Bègles : maison chaleureuse en plein centre,134742172,Juliette,Bgles,Bgles,44.80658,-0.54943,Entire home/apt,,4,1,2022-08-19,0.03,1,0,0,
 669187304790285687,Charmant appartement avec balcon-Musée d'Aquitaine,34719081,Clément,Bordeaux,Bordeaux Sud,44.834495,-0.5750398,Entire home/apt,76,2,3,2022-12-30,0.08,1,322,0,33063008152CC
@@ -6871,8 +6828,7 @@ espace arboré, parking gratuit",4906481,Nadine,Ambars-et-Lagrave,Ambars-et-Lagr
 677963093572275998,"Le panoramique - Parking, Tram A, Netflix",44328011,Ludovic,Cenon,Palmer-Gravires-Cavailles,44.85760592325986,-0.525289848446846,Entire home/apt,45,2,114,2025-06-18,3.22,3,179,27,
 678069066732374427,Joli duplex atypique rénové 2 chambres et terrasse,329281259,Noemie,Bordeaux,Centre ville (Bordeaux),44.83590240575274,-0.5728168357281275,Entire home/apt,63,30,5,2025-05-31,0.21,8,238,3,"Available with a mobility lease only (""bail mobilité"")"
 678069126701846540,Appartement T2 rénové : Hugo,329281259,Noemie,Bordeaux,Centre ville (Bordeaux),44.83665,-0.57138,Entire home/apt,52,30,4,2025-04-30,0.12,8,156,2,"Available with a mobility lease only (""bail mobilité"")"
-678086367025331007,"Chambre privée Bordeaux,
-barrière Saint-Genès.",217731468,Antonin,Bordeaux,Nansouty - Saint Gens,44.82066,-0.57946,Private room,75,2,36,2023-09-18,1.02,1,364,0,
+678086367025331007,"Chambre privée Bordeaux, barrière Saint-Genès.",217731468,Antonin,Bordeaux,Nansouty - Saint Gens,44.82066,-0.57946,Private room,75,2,36,2023-09-18,1.02,1,364,0,
 678212905636165420,T3 moderne Bordeaux-Lac avec place parking couvert,34990087,Daniela,Bordeaux,Bordeaux Maritime,44.88171,-0.56971,Entire home/apt,93,2,44,2025-06-07,1.25,1,31,17,33063008250C5
 678224429971725285,Superbe appartement avec jardin et terrasse,6079190,Alessandra,Pessac,Le Monteil,44.80747,-0.66069,Entire home/apt,,4,15,2024-08-24,0.43,1,27,4,
 678611367671427343,Cocon de Charme Pour 2 à Bordeaux !,456430723,Quentin,Bordeaux,Centre ville (Bordeaux),44.839066,-0.57296,Entire home/apt,,2,38,2023-08-11,1.08,2,0,0,3306300816103
@@ -7000,8 +6956,7 @@ barrière Saint-Genès.",217731468,Antonin,Bordeaux,Nansouty - Saint Gens,44.820
 701955482696427655,Bruges : chambre privée en résidence  sécurisée,28629064,Sarah,Bruges,Bruges,44.8860074,-0.6104925,Private room,60,2,1,2022-09-09,0.03,1,363,0,
 702001886659437738,Hyper centre avec terrasse à tourny,10798726,Julien & Laure-Hélène,Bordeaux,Centre ville (Bordeaux),44.844587560353204,-0.5803103372454643,Entire home/apt,172,3,31,2025-06-11,0.93,2,41,8,3306300941117
 702673138892782958,Villa avec piscine et studio indépendant,22951623,Stéphanie,Gradignan,Gradignan,44.77359,-0.62543,Entire home/apt,250,7,0,,,2,365,0,
-702775787429719496,"Appartement partagé.
-Proche gare et tram",474325943,Sandra,Cenon,Palmer-Gravires-Cavailles,44.85508129999999,-0.5291308,Private room,29,1,77,2025-02-21,2.25,1,364,14,
+702775787429719496,"Appartement partagé. Proche gare et tram",474325943,Sandra,Cenon,Palmer-Gravires-Cavailles,44.85508129999999,-0.5291308,Private room,29,1,77,2025-02-21,2.25,1,364,14,
 702803262460994453,Appartement de standing lumineux tout équipé calme,36975258,Maxime,Bgles,Bgles,44.7993482,-0.5434722,Entire home/apt,81,1,20,2025-05-09,0.91,1,363,11,
 702905848142590027,Lumineux et calme appartement en hyper centre,159703980,Alice,Bordeaux,Centre ville (Bordeaux),44.83792,-0.56699,Entire home/apt,94,10,0,,,1,362,0,330630086777C
 703302773123513780,Loft 70m2 proche Bordeaux,477040324,Sylvain,Carbon-Blanc,Carbon-Blanc,44.89523,-0.4981,Entire home/apt,90,2,1,2022-09-16,0.03,1,25,0,
@@ -7080,9 +7035,7 @@ Proche gare et tram",474325943,Sandra,Cenon,Palmer-Gravires-Cavailles,44.8550812
 720276922965346518,Maison de campagne familiale avec piscine,226934866,Maxime,Pessac,France Alouette,44.78244,-0.66874,Entire home/apt,304,2,24,2025-06-09,0.98,1,316,20,
 720306765054747006,Loft hyper-centre - Gambetta/triangle d’or,78687085,Nicolas,Bordeaux,Centre ville (Bordeaux),44.84343,-0.58135,Entire home/apt,,20,30,2025-05-04,0.90,1,5,7,3306300797653
 720651945006390212,Bordeaux jardin public  très bel appartement,14501279,Valerie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.84968217794282,-0.5741422570278609,Entire home/apt,170,2,53,2025-05-11,1.60,1,345,13,330630085191A
-720660578555215348,"au coeur de saint paul a bordeaux
-
-wifi",43097777,Chantal,Bordeaux,Centre ville (Bordeaux),44.83604,-0.5717,Entire home/apt,69,1,41,2025-06-04,1.25,1,359,8,3306300852126
+720660578555215348,"au coeur de saint paul a bordeaux wifi",43097777,Chantal,Bordeaux,Centre ville (Bordeaux),44.83604,-0.5717,Entire home/apt,69,1,41,2025-06-04,1.25,1,359,8,3306300852126
 720680168323541630,Magnifique rooftop avec vue imprenable sur Garonne,480403596,Paul Edward,Bordeaux,La Bastide,44.8545,-0.54985,Entire home/apt,162,3,6,2023-09-23,0.18,1,363,0,3306300852020
 720730011964187087,"Maison 4* spacieuse et chaleureuse, tout confort.",19250401,Armelle,Le Taillan-Mdoc,Le Taillan-Mdoc,44.92782,-0.67264,Entire home/apt,100,2,2,2023-12-15,0.06,3,6,0,
 720820450163655990,Grand appartement 92 m2 avec places de parkings,120725094,Andrew,Bordeaux,Bordeaux Maritime,44.86476,-0.54981,Entire home/apt,104,1,31,2024-07-31,2.10,1,29,10,3306301150152
@@ -7090,8 +7043,7 @@ wifi",43097777,Chantal,Bordeaux,Centre ville (Bordeaux),44.83604,-0.5717,Entire 
 722159984390391946,appartement agréable à 15 min du tramway,99882703,Nathan,Carbon-Blanc,Carbon-Blanc,44.89528,-0.50509,Entire home/apt,,3,14,2024-10-17,0.43,1,0,4,
 722328036258165545,Sweet Melody - Beau T2 - Quartier Saint Pierre,164626639,Agence Cocoonr Bordeaux,Bordeaux,Centre ville (Bordeaux),44.8370017,-0.5705195,Entire home/apt,102,1,30,2025-06-22,0.96,83,326,14,33063004543E1
 722385144737164528,Charmant T2 atypique en plein hypercentre,373493615,Alexia,Bordeaux,Centre ville (Bordeaux),44.84023774158953,-0.5719003665948841,Entire home/apt,72,2,22,2024-12-26,0.71,1,338,3,330630087632D
-723768025659199244,"Mignon studio sur jardin.
-L'Échoppée Belle",132069543,Yann,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85691,-0.56593,Entire home/apt,69,2,163,2025-06-13,4.90,2,219,52,33063007126FD
+723768025659199244,"Mignon studio sur jardin. L'Échoppée Belle",132069543,Yann,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85691,-0.56593,Entire home/apt,69,2,163,2025-06-13,4.90,2,219,52,33063007126FD
 724379284300178045,T2 lumineux - Sainte Catherine,418682543,Clarisse,Bordeaux,Centre ville (Bordeaux),44.83699,-0.57422,Entire home/apt,70,2,56,2025-06-21,1.86,1,62,17,3306300886020
 724445400480408069,Chambre équipée cosy Bordeaux | Parking Free,82028528,Guillaume,Lormont,Lormont,44.86777,-0.51302,Private room,32,1,27,2024-09-09,1.11,1,363,3,
 725411655824274544,Magnifique appartement avec une vue panoramique,89321335,Mélina,Merignac,Centre ville (Merignac),44.83712,-0.64648,Entire home/apt,108,2,18,2023-09-17,0.56,1,364,0,
@@ -7200,8 +7152,7 @@ L'Échoppée Belle",132069543,Yann,Bordeaux,Chartrons - Grand Parc - Jardin Publ
 751173303213989138,Duplex cosy centre historique,92776601,Nancy,Bordeaux,Centre ville (Bordeaux),44.83763,-0.56893,Entire home/apt,85,1,33,2025-06-22,1.03,1,4,5,33063008700b1
 751225956330921786,Pavillon de plein pied.,486028421,Alexandre,Ambars-et-Lagrave,Ambars-et-Lagrave,44.93765810277958,-0.5021179094910622,Entire home/apt,106,2,80,2025-06-15,2.71,1,27,27,
 751281686038752162,Gîte calme avec grande terrasse bois,33393378,Benoit,Ambars-et-Lagrave,Ambars-et-Lagrave,44.93665,-0.50239,Entire home/apt,40,4,36,2025-01-10,1.17,2,196,8,
-751434211558440636,"Gîte - 4/5 classé 3 étoiles 
-2 VTT, wifi Bus-Tram",2894656,Virginie,Gradignan,Gradignan,44.754517344601865,-0.6222744444580175,Entire home/apt,77,7,16,2025-03-20,0.52,1,202,6,
+751434211558440636,"Gîte - 4/5 classé 3 étoiles 2 VTT, wifi Bus-Tram",2894656,Virginie,Gradignan,Gradignan,44.754517344601865,-0.6222744444580175,Entire home/apt,77,7,16,2025-03-20,0.52,1,202,6,
 751869492782316975,Bel hébergement au pied du tram,20261586,Jordane,Le Bouscat,Le Bouscat,44.86226,-0.60374,Entire home/apt,,3,1,2023-01-16,0.03,1,0,0,
 751910070216729588,Bordeaux appartement vu sur Garonne,331145655,Carole-Anne,Bordeaux,Bordeaux Sud,44.83534,-0.56472,Entire home/apt,81,1,25,2024-06-23,0.79,1,364,0,33063008704C9
 752043618889552136,Maison Charantoé : countryside vibes into the city,7253806,Charlotte,Eysines,Eysines,44.88050475078838,-0.6308364596589258,Private room,47,2,10,2024-09-26,0.35,1,49,2,
@@ -7266,8 +7217,7 @@ L'Échoppée Belle",132069543,Yann,Bordeaux,Chartrons - Grand Parc - Jardin Publ
 767311467767267199,Capucins Bordeaux,47439044,Sylvain,Bordeaux,Bordeaux Sud,44.82881,-0.56427,Entire home/apt,140,3,1,2023-09-11,0.05,1,175,0,3306300496162
 767400856975759248,Bali Chic*Jacuzzi*Terrasse*Netflix*Proche Bordeaux,488970532,Louise,Villenave-d'Ornon,Villenave-d'Ornon,44.78001,-0.55606,Entire home/apt,106,1,217,2025-05-31,6.93,2,197,64,
 767418874995643043,"Petite chambre cosy, sde et wc.",180421575,Sophie,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82562,-0.6136,Private room,52,1,78,2025-06-17,2.69,1,207,37,
-767458916665527092,"Chambre indépendante sur jardin
-l'Échoppée Belle",132069543,Yann,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85677,-0.56514,Private room,63,2,142,2025-06-13,4.53,2,284,53,3306300712704
+767458916665527092,"Chambre indépendante sur jardin l'Échoppée Belle",132069543,Yann,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85677,-0.56514,Private room,63,2,142,2025-06-13,4.53,2,284,53,3306300712704
 767496531128398482,Chambre d'Amour* SPA* Terrasse*Bordeaux*Parking,6235238,Marie,Bruges,Bruges,44.87969,-0.62264,Entire home/apt,118,1,187,2025-06-09,5.99,1,359,59,
 767888576003846371,Cosy T3 proche gare et Nansouty,16900168,Antoine,Bordeaux,Nansouty - Saint Gens,44.82316,-0.56705,Entire home/apt,85,2,122,2025-05-25,3.94,16,286,39,33063008788C3
 767984293932950323,T3 Duplex entre gare et Nansouty,16900168,Antoine,Bordeaux,Nansouty - Saint Gens,44.82308,-0.5671,Entire home/apt,74,2,107,2025-06-13,3.43,16,335,47,33063008796F3
@@ -7487,8 +7437,7 @@ l'Échoppée Belle",132069543,Yann,Bordeaux,Chartrons - Grand Parc - Jardin Publ
 816448082367650950,Cosy near train station & Bordeaux WIFI terrace,118938431,Arthur,Bordeaux,Bordeaux Sud,44.82677,-0.55946,Entire home/apt,68,2,68,2025-06-01,2.72,1,6,16,33063009087CC
 816495666075202124,Chambre indépendante.,498851099,David,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.8945413,-0.7553789999999999,Entire home/apt,38,2,12,2024-09-06,0.43,1,234,4,
 816520207183586738,Petit Cocon -baignoire balnéo - Parking - 300mTram,40456066,Baptiste,Lormont,Lormont,44.87818,-0.52713,Entire home/apt,145,2,25,2023-07-27,0.89,1,83,0,
-816597791822751709,"Appartement
-plein de charme Pessac",498878029,Pierre-Etienne,Pessac,Le Bourg,44.80527,-0.62954,Entire home/apt,,3,0,,,1,0,0,
+816597791822751709,"Appartement plein de charme Pessac",498878029,Pierre-Etienne,Pessac,Le Bourg,44.80527,-0.62954,Entire home/apt,,3,0,,,1,0,0,
 816629036422176710,Superbe appartement à 10min du centre ville,25216924,Marine,Bordeaux,La Bastide,44.85379,-0.54041,Entire home/apt,92,2,34,2025-06-15,1.17,2,356,15,330630090799C
 816700898715354887,Maison familiale chaleureuse et cosy avec jardin,55400118,Thibault,Floirac,Floirac,44.82744553572165,-0.5299253761768341,Entire home/apt,103,2,5,2024-11-03,0.17,1,123,1,
 817174596557548938,T2 hypercentre - St Pierre,154039519,Louis,Bordeaux,Centre ville (Bordeaux),44.83770996178509,-0.5741375684738159,Entire home/apt,81,5,21,2025-05-18,0.73,1,64,10,33063009081A8
@@ -7634,8 +7583,7 @@ plein de charme Pessac",498878029,Pierre-Etienne,Pessac,Le Bourg,44.80527,-0.629
 843919835083337193,Room avec entrée et piscine privativeTram  C à 5mn,23279901,Lanaja,Blanquefort,Blanquefort,44.9076799,-0.6256353,Private room,,2,5,2023-05-12,0.19,1,0,0,
 844306332300218324,"Maison cosy à 10mn du centre de Bordeaux, au calme",116421429,Catherine,Bgles,Bgles,44.81814,-0.54102,Entire home/apt,134,3,12,2025-05-26,0.47,1,364,3,
 844679182834820178,Echoppe Bèglaise,261716923,Christophe,Bgles,Bgles,44.8090619,-0.5737545,Entire home/apt,270,2,10,2024-08-13,0.38,1,173,2,
-844692941886712712,"Studio idéalement situé
-Tram C Arrêt Terre neuve",327774119,Gigi,Bgles,Bgles,44.81133,-0.54594,Entire home/apt,46,4,75,2025-06-21,2.73,1,89,39,
+844692941886712712,"Studio idéalement situé Tram C Arrêt Terre neuve",327774119,Gigi,Bgles,Bgles,44.81133,-0.54594,Entire home/apt,46,4,75,2025-06-21,2.73,1,89,39,
 844702595345485396,Chambre dans maison et sa terasse,45380913,Valérie,Bgles,Bgles,44.80275,-0.56556,Private room,35,1,26,2025-06-18,1.02,1,240,6,
 844830453766604546,T2 charmant duplex pour étudiant en hyper centre,504880603,Franck,Bordeaux,Centre ville (Bordeaux),44.84271,-0.58242,Entire home/apt,20,30,0,,,1,319,0,"Available with a mobility lease only (""bail mobilité"")"
 844885931465147448,Le confort sous la palmeraie - Parking gratuit,431718686,Florian,Merignac,Bourran,44.840781,-0.6358526999999999,Entire home/apt,51,1,126,2025-06-10,4.54,16,341,44,
@@ -8221,10 +8169,7 @@ Tram C Arrêt Terre neuve",327774119,Gigi,Bgles,Bgles,44.81133,-0.54594,Entire h
 917375881991271612,LE COSY T2 - Parking - Confortable - Spacieux,153846119,Benjamin,Talence,Talence,44.80415,-0.5778,Entire home/apt,57,1,20,2025-01-01,0.87,3,285,11,
 917396489900926939,Bel appartement lumineux et spacieux,336572862,Prune,Pessac,Verthamon,44.8199,-0.60415,Entire home/apt,79,2,3,2025-04-20,0.13,2,100,2,
 917443246332349481,"""Gallien"" logement avec terrasse dans hypercentre",464534526,Djema,Bordeaux,Centre ville (Bordeaux),44.84415,-0.5825,Entire home/apt,163,2,56,2025-06-24,2.32,6,96,32,3306301001143
-917481232324651706,"Le Petit Chartrons 
-Centre ville
-Cité du vin
-Plage",92310446,Veronique,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.854260489004325,-0.5725161830837149,Entire home/apt,89,2,94,2025-05-26,3.93,1,179,31,3306301006170
+917481232324651706,"Le Petit Chartrons Centre ville Cité du vin Plage",92310446,Veronique,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.854260489004325,-0.5725161830837149,Entire home/apt,89,2,94,2025-05-26,3.93,1,179,31,3306301006170
 917547977293072796,T2 agréable,433950244,Michael,Bruges,Bruges,44.885203641482356,-0.6013000407689244,Entire home/apt,50,3,42,2025-04-21,1.73,1,334,10,
 917818290692589402,Appartement tout confort Mérignac Centre parking 2,8276360,Roberta Maria,Merignac,Centre ville (Merignac),44.84276328246098,-0.6515796482563019,Entire home/apt,86,2,2,2023-08-03,0.09,2,51,0,
 917871858476413905,Appartement idéalement situé au pied du tramway,520993579,Veronique,Le Bouscat,Le Bouscat,44.867042,-0.6044682,Entire home/apt,80,7,15,2025-04-07,0.66,1,76,6,
@@ -8319,8 +8264,7 @@ Plage",92310446,Veronique,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.854
 926843723786401883,Superbe maison proche Bordeaux,355497248,Akim,Bruges,Bruges,44.8809761,-0.5961833999999999,Entire home/apt,188,1,10,2024-06-23,0.42,1,267,0,
 926865022641680094,Petite échoppe Bordeaux - terrasse et parking,41726153,Manon,Bgles,Bgles,44.81179070480661,-0.5595530569553375,Entire home/apt,48,2,11,2025-06-18,0.47,1,37,7,
 926865136028156168,Villa Piscine & Clim proche Pessac Centre,10289422,Karen & Romain,Pessac,Brivazac-Candau,44.8081788,-0.6174332,Entire home/apt,158,2,4,2024-08-31,0.17,1,7,3,
-927160187723263321,"Appart 
-La campagne à la ville.",110095315,Lilas,Villenave-d'Ornon,Villenave-d'Ornon,44.778002296349406,-0.5783654004335403,Entire home/apt,,3,17,2025-05-04,0.81,1,133,5,
+927160187723263321,"Appart La campagne à la ville.",110095315,Lilas,Villenave-d'Ornon,Villenave-d'Ornon,44.778002296349406,-0.5783654004335403,Entire home/apt,,3,17,2025-05-04,0.81,1,133,5,
 927452275369344055,Appartement traversant centre,233824808,Anissa,Bordeaux,Centre ville (Bordeaux),44.83590905400865,-0.5880817487725416,Entire home/apt,63,1,15,2025-06-11,0.63,2,17,5,330630101440F
 927591752200658394,Maison cosy quartier bacalan,95564546,Valentin,Bordeaux,Bordeaux Maritime,44.87448113039269,-0.5497910460327171,Entire home/apt,126,3,12,2025-01-01,0.52,1,146,5,330630101943C
 927631348240509319,Au calme en ville,390822897,Christelle,Cenon,Palmer-Gravires-Cavailles,44.84783,-0.52828,Private room,50,2,1,2023-07-29,0.04,1,364,0,
@@ -8384,8 +8328,7 @@ La campagne à la ville.",110095315,Lilas,Villenave-d'Ornon,Villenave-d'Ornon,44
 932714843920490028,Appartement de 50m2 tout équipé avec piscine,524923086,Joachim,Gradignan,Gradignan,44.786,-0.62316,Entire home/apt,70,3,0,,,1,269,0,
 932917177112437052,Entre Bordeaux/Plages Océanes/ Châteaux du Médoc,524975622,Eric,Saint-Aubin-de-Mdoc,Saint-Aubin-de-Mdoc,44.916675,-0.7428629999999999,Entire home/apt,165,4,22,2025-06-24,0.94,1,346,6,
 933013040701201130,GuestReady - A Downtown stay in Bordeaux,524987270,Anais,Bordeaux,Centre ville (Bordeaux),44.8377087157938,-0.571509523097239,Entire home/apt,88,1,16,2025-06-22,0.69,1,232,7,3306300992378
-933110626641299728,"Appartement calme et lumineux
-à 200 m des Quais",14030118,Stéphanie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.857160538297656,-0.5665526166558266,Entire home/apt,63,3,20,2024-11-09,0.87,1,258,8,3306301020941
+933110626641299728,"Appartement calme et lumineux à 200 m des Quais",14030118,Stéphanie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.857160538297656,-0.5665526166558266,Entire home/apt,63,3,20,2024-11-09,0.87,1,258,8,3306301020941
 933151437915496387,Appartement T5 spacieux et lumineux,524886789,Quentin,Bordeaux,La Bastide,44.850043,-0.559027,Entire home/apt,,2,43,2025-05-19,1.83,1,39,16,3306300973098
 933243642370510431,Maison 3 chambres,36967448,Benjamin,Bordeaux,Nansouty - Saint Gens,44.82173,-0.58211,Entire home/apt,,365,0,,,2,364,0,330630101974E
 933471721934177024,Maison familiale centre historique/gare Bordeaux,10590170,Laure,Bordeaux,Bordeaux Sud,44.814488024613404,-0.5648602367781312,Entire home/apt,,7,4,2024-07-25,0.18,1,0,1,3306301019024
@@ -8413,8 +8356,7 @@ La campagne à la ville.",110095315,Lilas,Villenave-d'Ornon,Villenave-d'Ornon,44
 936058390565859880,2 belles chambres spacieuses.,490577550,David,Bgles,Bgles,44.7839785,-0.5648423,Private room,63,1,13,2025-06-09,0.55,3,349,7,
 936094423945257236,Très bel appartement Chartrons - Long term stay,3935865,Frank,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.8526,-0.57605,Entire home/apt,43,30,1,2023-10-31,0.05,5,0,0,"Available with a mobility lease only (""bail mobilité"")"
 936185250353091014,T3- 700€/mois-1-31 août.,159070683,Ruth,Villenave-d'Ornon,Villenave-d'Ornon,44.78067,-0.56663,Entire home/apt,,31,0,,,2,269,0,
-936189284308940074,"Studio indépendant:27 m2
-ProcheTRAM,TER & Aéroport",116275945,Christine,Pessac,Le Monteil,44.8077,-0.66187,Entire home/apt,55,2,13,2025-06-13,0.60,1,235,7,
+936189284308940074,"Studio indépendant:27 m2 ProcheTRAM,TER & Aéroport",116275945,Christine,Pessac,Le Monteil,44.8077,-0.66187,Entire home/apt,55,2,13,2025-06-13,0.60,1,235,7,
 936767485237778387,Appartement cosy proche gare,10754947,Roxane,Bordeaux,Bordeaux Sud,44.82719187126047,-0.5560215223415349,Entire home/apt,,365,0,,,2,0,0,33063010272BC
 936880678906607898,Charming studio flat in Bordeaux,414256747,Alfred,Bordeaux,Bordeaux Sud,44.828,-0.56715,Entire home/apt,62,1,71,2025-06-22,3.15,61,337,11,33063010140F6
 936884512748615425,Lovely studio Bordeaux Saint Jean,414256747,Alfred,Bordeaux,Bordeaux Sud,44.82792,-0.56647,Entire home/apt,62,1,15,2025-04-10,0.67,61,300,7,33063010141FC
@@ -8448,8 +8390,7 @@ ProcheTRAM,TER & Aéroport",116275945,Christine,Pessac,Le Monteil,44.8077,-0.661
 939083370001846926,Échoppe d’artistes ! (10mn de la gare),13932756,Diane,Bordeaux,Nansouty - Saint Gens,44.82156,-0.56723,Private room,48,1,55,2025-06-19,2.38,1,87,18,
 939121697721469655,Petit coin de paradis à 30 min de la plage,33899756,Ludivine,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.89976,-0.7444,Entire home/apt,290,7,1,2024-08-18,0.10,1,212,1,
 939126092676562470,Chambre privative tout confort avec entrée privée,500888937,David,Bordeaux,Nansouty - Saint Gens,44.82871292439281,-0.5786681547760963,Private room,40,2,30,2025-06-11,1.31,32,0,16,
-939140493998320605,"Chambre
- chez Corinne et Bruno.",69032581,Corinne,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85148,-0.58147,Private room,46,1,75,2025-06-25,3.44,1,81,40,
+939140493998320605,"Chambre chez Corinne et Bruno.",69032581,Corinne,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85148,-0.58147,Private room,46,1,75,2025-06-25,3.44,1,81,40,
 939156442074816890,Charmant appartement au coeur des Chartrons,36776029,Rémi,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.8534024636032,-0.5765262116393988,Entire home/apt,86,2,11,2025-05-17,0.54,1,20,4,3306301026280
 939175737110089556,Chambre dans maison de charme,121177657,Isabelle,Pessac,Le Monteil,44.81125,-0.66419,Private room,45,1,11,2024-09-27,0.50,6,332,6,
 939187216569833341,"Superb studio cosy,  terrasse, parking, wifi",135269010,Jac,Talence,Talence,44.8217632013768,-0.5918892130818887,Entire home/apt,47,2,46,2025-06-16,2.03,2,261,26,
@@ -8463,8 +8404,7 @@ ProcheTRAM,TER & Aéroport",116275945,Christine,Pessac,Le Monteil,44.8077,-0.661
 940263450368074041,"T2 Lumineux 50m²+20m² Terrasse, Piano",49238969,Antonin,Bordeaux,Bordeaux Sud,44.815752131599616,-0.5529895999057063,Entire home/apt,,6,5,2024-12-28,0.22,1,0,2,3306301026592
 940294236354904768,Jolie maison genre échoppe,526671782,Christianne,Bordeaux,Caudran,44.85606203007255,-0.6102242375921817,Entire home/apt,140,7,0,,,1,13,0,33063010277DA
 940300245989023113,Villa CarpeDiem. logement entier 4 ch. 8 voy.,95699575,Pascal,Pessac,Magonty,44.79642,-0.6951,Entire home/apt,342,1,15,2025-04-20,0.71,6,88,6,
-940317229927386551,"superbe appartement premium+
- calme proche centre.",527029618,Alix,Bordeaux,Caudran,44.84674412875044,-0.620521837573238,Entire home/apt,102,2,21,2025-06-15,0.96,1,261,14,33063010273C2
+940317229927386551,"superbe appartement premium+ calme proche centre.",527029618,Alix,Bordeaux,Caudran,44.84674412875044,-0.620521837573238,Entire home/apt,102,2,21,2025-06-15,0.96,1,261,14,33063010273C2
 940416300106037814,Une chambre spacieuse dans appartement élégant,19297295,Didier,Bordeaux,Caudran,44.84867,-0.60099,Private room,390,3,0,,,1,270,0,330630103104C
 940423871153340753,Appart cosy Bordeaux Sud,24136003,Anna,Bordeaux,Nansouty - Saint Gens,44.82451,-0.5693,Entire home/apt,84,2,21,2025-05-10,0.96,1,354,8,33063010279E6
 940447873350786322,Appartement coeur Bordeaux,423698,Matthieu,Bordeaux,Centre ville (Bordeaux),44.83771328971589,-0.570129007101059,Entire home/apt,,5,2,2024-08-22,0.19,1,0,2,33063012259D2
@@ -8603,8 +8543,7 @@ ProcheTRAM,TER & Aéroport",116275945,Christine,Pessac,Le Monteil,44.8077,-0.661
 957157223246543329,Échoppe avec jardin,531605527,Dominique,Bordeaux,Nansouty - Saint Gens,44.82417,-0.5868,Private room,47,2,4,2024-10-06,0.19,1,88,2,
 957168076079399426,Chambre privée proche Cenon Gare,28278417,Mandy,Cenon,Gambetta-Mairie-Lissandre,44.85563613105363,-0.5315423688428164,Private room,35,3,1,2023-09-27,0.05,1,47,0,
 957192951428741379,"Appart ""Le Club"", Lumineux T2, centre de Mérignac",517820772,Julien,Merignac,Centre ville (Merignac),44.8382,-0.64631,Entire home/apt,65,2,22,2024-08-11,0.98,1,355,1,
-957293350369041697,"Bel appartement proche aéroport 
-58m² avec parking",487659051,Sébastien,Merignac,Beaudsert,44.844401196886494,-0.6779658794403076,Entire home/apt,,2,33,2024-09-22,1.46,1,0,6,
+957293350369041697,"Bel appartement proche aéroport 58m² avec parking",487659051,Sébastien,Merignac,Beaudsert,44.844401196886494,-0.6779658794403076,Entire home/apt,,2,33,2024-09-22,1.46,1,0,6,
 957368315297780552,Appartement cosy Mérignac Arlac,100632565,Yoann,Merignac,Arlac,44.820693954560944,-0.6216677033060594,Entire home/apt,135,3,0,,,1,267,0,
 957671058907498581,Charming little house for 2p,531746163,Francoise Et Francis,Bordeaux,La Bastide,44.8418284,-0.5578979,Entire home/apt,,1,24,2024-08-21,1.15,1,0,4,33063010630D3
 957829369200382013,Grand duplex avec toit-terrasse,2517149,Julien,Bordeaux,Bordeaux Sud,44.831644497577905,-0.5668490007519722,Entire home/apt,151,2,40,2025-06-09,2.02,2,254,19,3306301058208
@@ -8701,8 +8640,7 @@ ProcheTRAM,TER & Aéroport",116275945,Christine,Pessac,Le Monteil,44.8077,-0.661
 967382952275795570,Chambre paisible,45979677,Micha,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.88734,-0.69243,Private room,,1,12,2024-08-23,0.54,2,0,2,
 967390280738396100,Le calme,534174848,Sandrine,Ambs,Ambs,45.0185483,-0.5361785,Private room,83,1,0,,,1,268,0,
 967402124221171171,1 chambre calme bordeaux centre + parking privé,533975453,Arthur,Bordeaux,Centre ville (Bordeaux),44.84966632308629,-0.5908160682574626,Private room,40,1,4,2025-03-16,0.18,1,86,1,
-967743498212774477,"chambre privée 
-sdb et WC privés",88539013,Eve,Talence,Talence,44.799067,-0.58463,Private room,32,3,15,2025-06-03,0.69,1,203,12,
+967743498212774477,"chambre privée sdb et WC privés",88539013,Eve,Talence,Talence,44.799067,-0.58463,Private room,32,3,15,2025-06-03,0.69,1,203,12,
 967858915114708147,Bel appartement idéalement situé,316693809,Fabien,Bruges,Bruges,44.87888,-0.60108,Entire home/apt,108,1,0,,,1,269,0,
 967884125616504308,Appartement 45m2 chic + parking,18534138,Helene,Merignac,Centre ville (Merignac),44.840052902940485,-0.666145384311676,Entire home/apt,59,4,49,2025-06-01,2.25,2,0,19,
 967927478686361403,Chambre privée dans maison,507471739,Valerie,Bruges,Bruges,44.8793,-0.61686,Private room,90,2,1,2023-09-11,0.05,1,269,0,
@@ -8782,8 +8720,7 @@ sdb et WC privés",88539013,Eve,Talence,Talence,44.799067,-0.58463,Private room,
 974715283992154956,Appartement centre des chartrons,314209832,Paul,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85599,-0.57091,Entire home/apt,,365,0,,,1,269,0,1234567890123
 974735132723000497,Charmant et fonctionnel,484550898,Manuel,Talence,Talence,44.80142197625713,-0.5947604030370712,Entire home/apt,78,2,34,2025-06-09,1.55,1,246,12,
 975073935874043150,Luminous typical Bordeaux house with a terrace,144398288,Gabrielle,Bordeaux,La Bastide,44.85051571231943,-0.5455160513520241,Entire home/apt,130,6,5,2024-12-29,0.35,1,225,4,33063010835FB
-975191304864706499,"Maison Moderne,
-Jardin,",99355182,Jean-Baptiste,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82638,-0.595,Entire home/apt,,3,0,,,1,0,0,Exempt - hotel-type listing
+975191304864706499,"Maison Moderne, Jardin,",99355182,Jean-Baptiste,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82638,-0.595,Entire home/apt,,3,0,,,1,0,0,Exempt - hotel-type listing
 975248272121131501,Chambre type studio haut de gamme,500888937,David,Bordeaux,Nansouty - Saint Gens,44.82871292439281,-0.5786681547760963,Private room,,2,1,2023-10-19,0.05,32,0,0,
 975307611296910349,Évasion,86322777,Monique,Pessac,Saige,44.79133,-0.63132,Entire home/apt,56,1,344,2025-06-22,15.78,1,102,195,
 975388367683963756,Ch chez l’hab à proximité du tram D,244477620,Jaya,Le Bouscat,Le Bouscat,44.859340828971774,-0.5966474225275816,Private room,43,1,5,2025-06-04,2.17,1,33,5,
@@ -9140,8 +9077,7 @@ Jardin,",99355182,Jean-Baptiste,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupe
 1037774893541198037,Chambre dans une maison avec jardin,150702805,Valerie,Artigues-Prs-Bordeaux,Artigues-Prs-Bordeaux,44.86187690000001,-0.4811081,Private room,41,1,15,2025-06-01,0.83,1,269,13,
 1038262542413089776,Studio sur patio aux Chartrons,131423031,Emilie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85431,-0.56939,Entire home/apt,80,4,72,2025-06-20,3.82,31,159,51,33063010932EE
 1038314947695066732,"Panoramic Rooftop in Bordeaux,Swimming Spa,Jacuzzi",46952540,Nicolas,Bordeaux,La Bastide,44.857917158240916,-0.5450842185557973,Entire home/apt,400,2,2,2024-07-20,0.16,1,44,1,33063010933F4
-1038346387661514451,"Chambre indépendante
-proche Tram, parking privé",109673408,Laurent,Bordeaux,La Bastide,44.841373528426026,-0.5519439652562141,Private room,63,2,69,2025-06-19,3.66,1,0,48,
+1038346387661514451,"Chambre indépendante proche Tram, parking privé",109673408,Laurent,Bordeaux,La Bastide,44.841373528426026,-0.5519439652562141,Private room,63,2,69,2025-06-19,3.66,1,0,48,
 1038450533486928447,Appartement tout confort- Parking privé,126036282,Abdelhakim,Bordeaux,Bordeaux Maritime,44.879587104721246,-0.570439983467097,Entire home/apt,,2,48,2025-06-15,2.55,1,0,32,33063010731DE
 1038838293001359484,Maison familiale bordelaise,512159463,Hermine,Bordeaux,Nansouty - Saint Gens,44.8123,-0.57321,Entire home/apt,315,5,0,,,1,263,0,
 1038922436398391308,Very lovely apartment Bordeaux,414256747,Alfred,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85062,-0.57581,Entire home/apt,60,1,87,2025-06-17,4.78,61,295,55,3306301085574
@@ -9152,8 +9088,7 @@ proche Tram, parking privé",109673408,Laurent,Bordeaux,La Bastide,44.8413735284
 1039776072730155867,Appartement ensoleillé,61486382,Maud,Bordeaux,Bordeaux Maritime,44.85810790000001,-0.5634703999999999,Entire home/apt,,2,2,2025-05-25,0.90,1,16,2,3306301094643
 1039842168011749657,Appart Hôtel bordeaux aéroport (tramway à 3 min).,300726687,Delphine Irena Pamela,Merignac,Beaudsert,44.836305583774404,-0.6842003390192986,Entire home/apt,40,3,13,2025-04-21,0.71,1,83,9,
 1039855050384232016,Maison familiale,78016310,Celine,Lormont,Lormont,44.88307,-0.52623,Entire home/apt,81,1,58,2025-06-22,3.09,1,314,24,
-1039889544150547000,"Studio climatisé avec terrasse sous
-tonnelle",549597628,Francois,Parempuyre,Parempuyre,44.94432,-0.60872,Entire home/apt,59,2,53,2025-06-23,2.83,1,235,25,
+1039889544150547000,"Studio climatisé avec terrasse sous tonnelle",549597628,Francois,Parempuyre,Parempuyre,44.94432,-0.60872,Entire home/apt,59,2,53,2025-06-23,2.83,1,235,25,
 1039967494979151249,Appartement - Bordeaux,55060081,Alice,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83172,-0.58666,Entire home/apt,,3,11,2024-10-29,0.63,1,0,3,330630109484F
 1040485578683894100,Maison familiale proche Bordeaux,14541906,Laure,Talence,Talence,44.813099196430436,-0.5949712378969066,Entire home/apt,117,2,3,2025-04-13,0.20,1,226,2,
 1040489942149370061,2 chambres vue 360 - Parking & Balcons,321162574,Coralie,Bordeaux,La Bastide,44.8370793,-0.5497027999999999,Entire home/apt,130,30,2,2024-12-15,0.16,26,291,1,"Available with a mobility lease only (""bail mobilité"")"
@@ -9179,8 +9114,7 @@ tonnelle",549597628,Francois,Parempuyre,Parempuyre,44.94432,-0.60872,Entire home
 1044777871080417333,Maison familiale moderne et cosy,63119928,Solenn,Bordeaux,Caudran,44.8410972,-0.6227241,Entire home/apt,235,3,2,2024-08-19,0.18,1,338,2,33063010967C1
 1044814844088596486,Villa Gaya,154026618,Novasol,Gradignan,Gradignan,44.751445,-0.616605,Entire home/apt,9999,1,0,,,1,0,0,
 1044894031079555605,Maison familiale avec jardin,35806566,Jessica,Merignac,Arlac,44.82771898440637,-0.6352262198925018,Entire home/apt,,14,2,2024-07-11,0.14,2,0,1,
-1044909827198695940,"Apt
-calme avec cour privée",550615717,Karine,Pessac,Verthamon,44.81591,-0.62182,Entire home/apt,,3,89,2025-06-14,4.96,1,82,65,
+1044909827198695940,"Apt calme avec cour privée",550615717,Karine,Pessac,Verthamon,44.81591,-0.62182,Entire home/apt,,3,89,2025-06-14,4.96,1,82,65,
 1044983235164694900,RDC de maison bordelaise calme,399096098,Alice,Bordeaux,Centre ville (Bordeaux),44.837978783932414,-0.5961142442667908,Entire home/apt,,5,1,2024-04-01,0.07,1,0,0,3306301133515
 1045362443585753779,Escapade Chic,550766188,Marie,Bordeaux,Centre ville (Bordeaux),44.83572,-0.56914,Entire home/apt,156,2,42,2025-06-10,2.30,2,129,23,33063010974EB
 1045459998616046615,Chambre dans maison cocooning,20693749,Clémence,Villenave-d'Ornon,Villenave-d'Ornon,44.80041,-0.57083,Private room,35,1,9,2025-05-15,0.53,1,257,6,
@@ -9258,9 +9192,7 @@ calme avec cour privée",550615717,Karine,Pessac,Verthamon,44.81591,-0.62182,Ent
 1060103285880829337,"Maison rénovée avec piscine, 4ch",28900046,Corentin,Bordeaux,Caudran,44.84524039999999,-0.6074415,Entire home/apt,,5,0,,,1,0,0,33063011031ED
 1060123665777038591,Maison neuve de 100m² au calme !,190070328,Anthony,Villenave-d'Ornon,Villenave-d'Ornon,44.7763,-0.54445,Entire home/apt,101,1,101,2025-06-09,5.85,2,47,71,
 1060518358873914247,Charmant appartement T2 Parc des expositions,28379821,Julien,Bordeaux,Bordeaux Maritime,44.8796600471993,-0.5703160911798477,Entire home/apt,80,3,50,2025-06-21,3.55,1,259,40,3306301119574
-1060781990212050639,"Bordeaux Bastide 
-grand et agréable 
-2 pièces/55m²",84295756,Milan,Bordeaux,La Bastide,44.84181,-0.55457,Entire home/apt,53,10,4,2025-04-21,0.26,1,75,3,330630111065C
+1060781990212050639,"Bordeaux Bastide grand et agréable 2 pièces/55m²",84295756,Milan,Bordeaux,La Bastide,44.84181,-0.55457,Entire home/apt,53,10,4,2025-04-21,0.26,1,75,3,330630111065C
 1060811634378361382,Grande maison proche du centre au calme Piscine,554208004,Laetitia,Bordeaux,Bordeaux Maritime,44.8697786,-0.5509440999999999,Entire home/apt,315,2,5,2024-08-22,0.35,1,19,3,330630075929F
 1060820962026274971,Chambre privée au milieu des arbres,30828860,Snéjana,Floirac,Floirac,44.84004,-0.5139,Private room,45,1,5,2025-06-01,0.38,1,88,4,
 1060915201476460519,Maison familiale sur pilotis - Rooftop et parking,321162574,Coralie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.8601707,-0.5746226999999999,Entire home/apt,,2,36,2025-06-22,2.32,26,3,28,3306301125170
@@ -9288,8 +9220,7 @@ grand et agréable
 1064380256135854226,1 Chambres appartement de 105 m²,57006021,Bastien,Talence,Talence,44.81192799999999,-0.576572,Private room,26,20,6,2025-06-15,0.53,6,67,6,
 1064552383964408056,"Grande villa au calme, piscine chauffée, piano",167906721,Leila,Bouliac,Bouliac,44.82382103410858,-0.49803055822849274,Entire home/apt,320,7,2,2024-08-17,0.19,1,166,2,
 1064586338220473547,Chambre • Bordeaux • Parking,133255838,Thibaut,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85762944332076,-0.5779965966939926,Private room,,2,15,2024-06-07,0.86,1,0,0,
-1065066331069910039,"Appartement
-Musée d'Aquitaine/Grande Synagogue",184544266,Amaury,Bordeaux,Bordeaux Sud,44.8335064,-0.5745097,Entire home/apt,90,7,19,2025-06-01,1.11,1,38,17,33063011065BA
+1065066331069910039,"Appartement Musée d'Aquitaine/Grande Synagogue",184544266,Amaury,Bordeaux,Bordeaux Sud,44.8335064,-0.5745097,Entire home/apt,90,7,19,2025-06-01,1.11,1,38,17,33063011065BA
 1065085640657079968,"Appartement,T2 avec balcon",398711347,Yacine,Bassens,Bassens,44.9147,-0.51939,Entire home/apt,56,1,0,,,1,266,0,
 1065344857666658731,L'américain - Tram B - Parking,431718686,Florian,Pessac,Arago-La Chataigneraie,44.7871635,-0.6540171,Entire home/apt,33,1,29,2025-04-09,1.67,16,261,15,
 1065714976432265893,"Proche université, jardin, 200m tram B, parking",458762842,Anthony,Talence,Talence,44.80277,-0.59586,Entire home/apt,80,4,2,2024-07-27,0.16,1,173,1,
@@ -9570,8 +9501,7 @@ Musée d'Aquitaine/Grande Synagogue",184544266,Amaury,Bordeaux,Bordeaux Sud,44.8
 1106605950046619917,Gite proche Aéroport,565735881,Audrey,Merignac,Beaudsert,44.84395,-0.68997,Entire home/apt,71,1,65,2025-06-14,4.56,1,249,59,
 1107021993594447530,"Maison familiale 10p avec jardin, piscine et clim",91302650,Laporte Many,Bordeaux,Caudran,44.8558697,-0.6135522999999999,Entire home/apt,450,3,4,2025-06-01,0.29,1,15,3,330630113392D
 1107198543554525441,Spacieux duplex avec terrasse,500888937,David,Bordeaux,Bordeaux Sud,44.8351763,-0.5668426,Entire home/apt,,2,6,2025-02-09,0.49,32,0,5,330630068310D
-1107260087589121931,"Maison 3 chambres avec piscine chauffée.
-parking",154457004,Julie,Le Bouscat,Le Bouscat,44.86195515188499,-0.6082667803966544,Entire home/apt,357,3,5,2024-08-15,0.39,1,169,3,
+1107260087589121931,"Maison 3 chambres avec piscine chauffée. parking",154457004,Julie,Le Bouscat,Le Bouscat,44.86195515188499,-0.6082667803966544,Entire home/apt,357,3,5,2024-08-15,0.39,1,169,3,
 1107703943060714166,Cozy Studio Quartier Judaique (Bail mobilité),18056052,Anne-Sophie,Bordeaux,Centre ville (Bordeaux),44.83996,-0.58981,Entire home/apt,27,30,5,2025-05-16,0.42,4,318,5,"Available with a mobility lease only (""bail mobilité"")"
 1107898118096147620,Joli appartement avec extérieur à 200m du tram C,135834277,Valentin,Le Bouscat,Le Bouscat,44.8649267,-0.5790048999999999,Entire home/apt,45,2,20,2025-05-16,1.75,16,260,20,
 1107900841319217227,Charmant T2 avec extérieur à 200m du tram C,135834277,Valentin,Le Bouscat,Le Bouscat,44.8649267,-0.5790048999999999,Entire home/apt,50,2,22,2025-04-25,2.14,16,265,22,
@@ -9629,8 +9559,7 @@ parking",154457004,Julie,Le Bouscat,Le Bouscat,44.86195515188499,-0.608266780396
 1115123533103835967,T2 lumineux avec terrasse et parking fermé.,528072269,Johanna,Le Haillan,Le Haillan,44.87831,-0.67035,Entire home/apt,,2,9,2025-03-14,0.61,9,53,5,
 1115152399603284602,"Large terrace, Bordeaux city center, 2 floors flat",6528290,Emilie,Bordeaux,Nansouty - Saint Gens,44.8266,-0.57541,Entire home/apt,183,2,3,2025-06-22,0.51,1,6,3,330630114014D
 1115180604016639123,Studio proche Caudéran  2è étage,567646214,Celine,Bordeaux,Caudran,44.8605494,-0.6358803,Entire home/apt,,1,1,2024-05-09,0.07,1,0,0,3306301140359
-1115263468481106038,"Ch. avec SDB &
-terrasse privées à 5 min du tram",5616304,Nicolas,Cenon,Gambetta-Mairie-Lissandre,44.85728,-0.53816,Private room,38,1,11,2025-05-23,0.72,1,90,7,
+1115263468481106038,"Ch. avec SDB & terrasse privées à 5 min du tram",5616304,Nicolas,Cenon,Gambetta-Mairie-Lissandre,44.85728,-0.53816,Private room,38,1,11,2025-05-23,0.72,1,90,7,
 1115712689893399014,Magnifique Villa avec piscine.,545564288,Sebastien,Bouliac,Bouliac,44.82123,-0.48231,Entire home/apt,900,6,0,,,1,222,0,
 1115724938346478676,Appartement d’architecte au centre de Bordeaux,99643049,Anita,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85347266364806,-0.5765393190085888,Entire home/apt,122,3,11,2025-05-24,0.75,1,72,7,33063009678B4
 1115921973316135861,Cosy 2 bdr flat with private garden! Hidden gem!,370915478,Gregoire,Bordeaux,Caudran,44.84009,-0.61459,Entire home/apt,143,1,25,2025-06-15,1.69,1,221,21,33063011562C1
@@ -9725,14 +9654,10 @@ terrasse privées à 5 min du tram",5616304,Nicolas,Cenon,Gambetta-Mairie-Lissan
 1125476431453408016,Echoppe familiale des Chartrons,37928151,Alexandre,Bordeaux,Bordeaux Maritime,44.8606443,-0.5594123,Entire home/apt,213,2,5,2025-06-01,0.36,1,17,2,330630114947D
 1125482802968541784,Vacances d'été du 26 juin au 09 juillet 2025,570078312,Tatiana,Bordeaux,Centre ville (Bordeaux),44.835627034480744,-0.5798647552728653,Entire home/apt,130,1,3,2025-06-08,0.25,1,269,3,Exempt - hotel-type listing
 1125793275997651270,Cozy House with home cinema,43662363,Marvin,Bordeaux,Nansouty - Saint Gens,44.81290403336113,-0.5705908796475642,Entire home/apt,153,4,0,,,1,88,0,3306301242822
-1125820091313367891,"Maison spacieuse, 
- grand jardin et grande piscine",33490577,Stephanie,Bordeaux,Caudran,44.85946508638143,-0.6218094828143692,Entire home/apt,,365,1,2024-05-31,0.08,1,267,0,3306301148235
+1125820091313367891,"Maison spacieuse,  grand jardin et grande piscine",33490577,Stephanie,Bordeaux,Caudran,44.85946508638143,-0.6218094828143692,Entire home/apt,,365,1,2024-05-31,0.08,1,267,0,3306301148235
 1125875492275571974,Pause parenthèse,570170146,Cedric,Lormont,Lormont,44.86708,-0.5195,Entire home/apt,54,1,5,2025-05-22,0.35,1,276,4,
 1125915802102664604,Jolie chambre avec terrasse,102968272,Béatrice,Bordeaux,Bordeaux Maritime,44.86842498467071,-0.5524236962951679,Private room,47,1,77,2025-06-20,5.17,1,217,62,
-1125916461534475148,"Beau T3 bien équipé 
-Victoire-gare
-Netflix
-Parking",547980699,Chihab,Bordeaux,Bordeaux Sud,44.828357440678545,-0.5718790276731708,Entire home/apt,84,30,47,2025-01-06,3.41,1,247,31,330630114812F
+1125916461534475148,"Beau T3 bien équipé Victoire-gare Netflix Parking",547980699,Chihab,Bordeaux,Bordeaux Sud,44.828357440678545,-0.5718790276731708,Entire home/apt,84,30,47,2025-01-06,3.41,1,247,31,330630114812F
 1126014854423386441,Villa avec piscine / proche Bordeaux,169467692,Amélie,Ambars-et-Lagrave,Ambars-et-Lagrave,44.93343,-0.49399,Entire home/apt,230,1,0,,,1,14,0,
 1126076476953568179,Appartement barrière de Toulouse grande Terrasse,179306512,Claire,Bordeaux,Nansouty - Saint Gens,44.812081534485216,-0.5731811388119761,Entire home/apt,46,4,7,2025-06-22,1.20,5,246,7,
 1126137781414179227,Appartement cosy climatisé avec jardin,568893838,Virginie,Bruges,Bruges,44.8841559,-0.6259738,Entire home/apt,59,5,5,2024-08-12,0.36,2,0,3,
@@ -9849,8 +9774,7 @@ Parking",547980699,Chihab,Bordeaux,Bordeaux Sud,44.828357440678545,-0.5718790276
 1137590952856398418,Charming and comfortable bedroom in coliving,169497320,Welkeys,Bordeaux,La Bastide,44.8441632,-0.5509161,Private room,,31,0,,,17,0,0,"Available with a mobility lease only (""bail mobilité"")"
 1137592932846861223,Private room in a coliving traditional house,169497320,Welkeys,Bordeaux,La Bastide,44.8441632,-0.5509161,Private room,,31,0,,,17,0,0,"Available with a mobility lease only (""bail mobilité"")"
 1137593909490240972,Apartment with a beautiful terrace in Bordeaux,169497320,Welkeys,Bordeaux,Bordeaux Sud,44.8309896,-0.5686777999999322,Entire home/apt,143,31,0,,,17,297,0,"Available with a mobility lease only (""bail mobilité"")"
-1137652280993467206,"T3 Cosy et Lumineux
-Logement proche Gare Bordeaux",15574424,Anissa,Bgles,Bgles,44.812709527553764,-0.549749918282032,Private room,90,2,9,2024-08-25,0.73,1,180,8,
+1137652280993467206,"T3 Cosy et Lumineux Logement proche Gare Bordeaux",15574424,Anissa,Bgles,Bgles,44.812709527553764,-0.549749918282032,Private room,90,2,9,2024-08-25,0.73,1,180,8,
 1138161651227429286,Appartement Mouneyra - Welkeys,184945495,Welkeys,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83215269999999,-0.5853596999999999,Entire home/apt,,3,9,2024-10-10,0.67,8,0,6,3306301150670
 1138282536833636030,Garonne - 1 Chambre+Canapé-lit+Balcon vue Garonne,572840196,Salwa,Bordeaux,La Bastide,44.8355088,-0.5528122999999999,Entire home/apt,90,2,32,2025-06-11,2.28,1,130,25,33063010774E1
 1138298499342571861,Duplex Atypique,506547579,Anthony,Bordeaux,Centre ville (Bordeaux),44.83639781415564,-0.5682849884033203,Entire home/apt,81,2,39,2025-06-15,2.75,2,358,36,330630112770D
@@ -9955,8 +9879,7 @@ Logement proche Gare Bordeaux",15574424,Anissa,Bgles,Bgles,44.812709527553764,-0
 1147576107867581095,Lovely house with terrace Bordeaux Bacalan,414256747,Alfred,Bordeaux,Bordeaux Maritime,44.87208177116926,-0.5491452832500748,Entire home/apt,65,1,14,2025-06-17,1.04,61,31,12,330630116139F
 1147598628145092316,Very nice apartment with Terrace and Garden,414256747,Alfred,Bordeaux,Bordeaux Maritime,44.86866,-0.54867,Entire home/apt,88,1,19,2025-06-24,1.45,61,137,18,33063007557CC
 1147640201172711590,"Appartement Hyper centre, confort, parking",53253353,Margaux,Bordeaux,Centre ville (Bordeaux),44.83898,-0.5756,Entire home/apt,160,2,4,2025-05-23,0.30,1,265,3,330630116761B
-1147714446325375717,"Maison de vacances 
-Piscine/Pétanque",184034244,Emilie,Merignac,Bourran,44.84932981042379,-0.6365291897329958,Entire home/apt,340,7,1,2024-08-17,0.10,1,225,1,
+1147714446325375717,"Maison de vacances Piscine/Pétanque",184034244,Emilie,Merignac,Bourran,44.84932981042379,-0.6365291897329958,Entire home/apt,340,7,1,2024-08-17,0.10,1,225,1,
 1147742432329232494,Appartement avec jardin,444764593,Jean-Philippe,Bordeaux,Centre ville (Bordeaux),44.836674,-0.598258,Entire home/apt,68,3,22,2025-06-22,1.59,1,275,18,3306301168033
 1147766747595140464,"Près de bordeaux, vignoble, mer",403216614,Nathalie,Gradignan,Gradignan,44.7702959,-0.6182513,Entire home/apt,203,1,0,,,1,214,0,
 1147793258826034549,bel appartement terrasse,34921246,Maud,Bordeaux,Bordeaux Sud,44.83319093545631,-0.5665640160441399,Entire home/apt,225,2,10,2025-06-15,0.93,1,40,10,3306301168139
@@ -9996,8 +9919,7 @@ Piscine/Pétanque",184034244,Emilie,Merignac,Bourran,44.84932981042379,-0.636529
 1152051548658651749,Chambre à louer Bruges centre,83472109,Ephrem,Bruges,Bruges,44.87903,-0.6141,Private room,68,1,2,2024-10-13,0.16,1,269,1,
 1152078730523265107,Chambre individuelle meublée,91135362,Laura,Bordeaux,Bordeaux Maritime,44.86878,-0.55135,Private room,50,29,1,2024-09-19,0.11,1,147,1,
 1152105728899558818,Studio indépendant au calme,4522889,Guillaume,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.82402,-0.59568,Private room,45,2,17,2025-04-21,1.33,2,236,16,
-1152170964344777947,"Bienvenue chez Marjorie,
-1 chambre avec sdb privée",154717786,Marjorie,Pessac,Le Monteil,44.80341,-0.64877,Private room,31,1,52,2025-06-06,3.83,1,298,41,
+1152170964344777947,"Bienvenue chez Marjorie, 1 chambre avec sdb privée",154717786,Marjorie,Pessac,Le Monteil,44.80341,-0.64877,Private room,31,1,52,2025-06-06,3.83,1,298,41,
 1152236487165733694,Appartement St Médard en Jalles,78620466,Pierre,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.89489,-0.71582,Entire home/apt,63,1,26,2025-03-16,1.96,1,173,21,
 1152305150264051927,Appartement au cœur de Bordeaux,529589233,Tom,Bordeaux,Bordeaux Sud,44.82855,-0.57288,Entire home/apt,68,3,2,2025-06-09,0.19,1,266,2,33063011699A5
 1152656683213199159,Grande Maison lumineuse Bordeaux  piscine chauffée,473406329,Jean-François,Talence,Talence,44.81408769999999,-0.5926074,Entire home/apt,280,2,0,,,1,268,0,
@@ -10031,8 +9953,7 @@ Piscine/Pétanque",184034244,Emilie,Merignac,Bourran,44.84932981042379,-0.636529
 1155203735382939087,Appartement à 10 Min de Bordeaux,286861255,Florian,Carbon-Blanc,Carbon-Blanc,44.89601,-0.4977,Entire home/apt,44,2,4,2024-08-23,0.35,1,53,4,
 1155683985624852767,À louer Chambre d’hôtes,260963688,Pascale,Bordeaux,Caudran,44.86540838361186,-0.6238573417067528,Private room,58,2,0,,,1,179,0,
 1155739609288085320,Studio dans résidence avec parking,577322469,Zahra,Talence,Talence,44.79644140906387,-0.5885758996009827,Entire home/apt,66,2,6,2025-03-14,0.47,1,363,4,
-1155845382253832222,"""Mie"" Magnifique  t2 Bordeaux 
-centre",464534526,Djema,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83135679999999,-0.5829241,Entire home/apt,99,3,20,2025-06-21,1.59,6,263,19,330630032429A
+1155845382253832222,"""Mie"" Magnifique  t2 Bordeaux centre",464534526,Djema,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83135679999999,-0.5829241,Entire home/apt,99,3,20,2025-06-21,1.59,6,263,19,330630032429A
 1155866345316064588,"Appartement central chaleureux, Place la Victoire",7269102,Vincent,Bordeaux,Bordeaux Sud,44.8283301,-0.5741248999999999,Entire home/apt,,2,17,2024-12-30,1.39,1,0,17,3306301174047
 1155885327473655837,Grande maison familiale piscine jardin salle jeux,10404250,Edouard,Bordeaux,Caudran,44.856019961555056,-0.6056706234812737,Entire home/apt,367,3,1,2025-05-11,0.64,1,72,1,33063011764D7
 1155940753058154948,Charmante Echoppe Bordeaux Centre,313289019,Philippe,Bordeaux,Centre ville (Bordeaux),44.84014,-0.59673,Entire home/apt,155,2,24,2025-06-22,1.88,1,138,22,330630117445F
@@ -10347,8 +10268,7 @@ centre",464534526,Djema,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83
 1187614431366189258,Chambre confort - face tram A - WIFI - ref C2/1,112866119,Séverine,Cenon,Palmer-Gravires-Cavailles,44.8631,-0.52062,Private room,,1,0,,,27,0,0,
 1187614459352116845,Chambre privée Lormont - WIFI - Tram A (ref N2/4),112866119,Séverine,Lormont,Lormont,44.872330791440156,-0.5225754569583858,Private room,27,1,1,2025-01-14,0.18,27,33,1,
 1187627978410202717,Chambre confort - Cenon - Tram A - WIFI - C1/1,564048958,Elise,Cenon,Palmer-Gravires-Cavailles,44.864395762374755,-0.5187017500368266,Private room,27,2,2,2024-09-03,0.19,21,0,2,
-1187662019627747104,"Bordeaux Haussmann 
-appartement lumineux et calme",30724636,Judith,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.86439,-0.57446,Entire home/apt,81,2,31,2025-06-15,3.20,1,30,31,330630108012F
+1187662019627747104,"Bordeaux Haussmann appartement lumineux et calme",30724636,Judith,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.86439,-0.57446,Entire home/apt,81,2,31,2025-06-15,3.20,1,30,31,330630108012F
 1187711049588187833,"Charmant studio, coeur historique",17595744,Caroline,Bordeaux,Bordeaux Sud,44.8324718,-0.5628236999999999,Entire home/apt,55,2,31,2025-01-03,2.73,1,349,31,33063012113B8
 1187736540420925452,Studio au cœur de Bordeaux,37431084,Mathieu,Bordeaux,Bordeaux Sud,44.82828,-0.56972,Entire home/apt,58,2,15,2025-06-09,1.42,1,165,15,330630121089A
 1188109146557153629,Maison proche tram au calme,85584684,Vanessa,Bruges,Bruges,44.87053,-0.57981,Entire home/apt,95,2,2,2024-10-06,0.21,1,365,2,
@@ -10517,8 +10437,7 @@ appartement lumineux et calme",30724636,Judith,Bordeaux,Chartrons - Grand Parc -
 1202984902309025041,Central / Charmant T2 terrasse,1984197,Annabelle,Bordeaux,Centre ville (Bordeaux),44.8406,-0.58389,Entire home/apt,82,3,3,2024-08-26,0.28,1,35,3,33063012252A8
 1203002328178747687,Appartement charmant et lumineux proche de la gare,4305727,Stéphane,Bordeaux,Bordeaux Sud,44.8173552,-0.5523416,Entire home/apt,67,4,12,2025-06-22,1.08,1,52,12,3306301227327
 1203312024135649796,Appart T2 Bordeaux Centre +Parking Souterrain,223403613,Helyam,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.8284806,-0.5841258000000001,Entire home/apt,68,1,34,2025-06-09,3.13,1,168,34,33063012251A2
-1203349115837423087,"L’Écrin de Liège -  Stumax
-studio Cosymax",590529139,Philippe,Pessac,Arago-La Chataigneraie,44.79220429241267,-0.6513164259934067,Entire home/apt,45,1,6,2025-06-24,6,1,19,6,93480647200023
+1203349115837423087,"L’Écrin de Liège -  Stumax studio Cosymax",590529139,Philippe,Pessac,Arago-La Chataigneraie,44.79220429241267,-0.6513164259934067,Entire home/apt,45,1,6,2025-06-24,6,1,19,6,93480647200023
 1203349199944565547,jolie échoppe 500m gare St jean,28680353,Marie,Bordeaux,Bordeaux Sud,44.82538421371937,-0.5602112636280341,Entire home/apt,114,2,5,2025-06-22,0.48,1,35,5,33063012254B4
 1203482454854367604,Appartement de charme,131423031,Emilie,Bordeaux,Bordeaux Sud,44.8350871,-0.5680995999999999,Private room,68,2,2,2025-06-22,0.58,31,325,2,
 1203546891825258000,Bel appartement avec cour - Pont de Pierre,98963055,Lea,Bordeaux,La Bastide,44.841211149660296,-0.5588530004024506,Entire home/apt,,4,7,2025-06-21,0.63,1,13,7,33063012258CC
@@ -10582,8 +10501,7 @@ studio Cosymax",590529139,Philippe,Pessac,Arago-La Chataigneraie,44.792204292412
 1211391245647039346,Chambre chez l’habitant,284717570,Eden,Bordeaux,Bordeaux Maritime,44.87996936552084,-0.5500216264423409,Private room,38,1,10,2025-06-05,1.11,2,365,10,
 1211447399607774107,A louer chambre  à Mérignac   Bordeaux  aéroport,486070507,Valérie,Merignac,Beutre,44.819,-0.6907,Private room,41,2,5,2025-06-19,0.67,1,126,5,
 1211456374590896671,chambre dans une colocation,115284844,Audrey,Talence,Talence,44.8182,-0.60041,Private room,,2,0,,,1,0,0,
-1211488228870724427,"Chambre en périphérie
- Bordeaux",70301122,Catherine,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.875342230117745,-0.7051698490977287,Private room,40,1,8,2024-10-05,0.74,1,156,8,
+1211488228870724427,"Chambre en périphérie Bordeaux",70301122,Catherine,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.875342230117745,-0.7051698490977287,Private room,40,1,8,2024-10-05,0.74,1,156,8,
 1211494291813700599,Chambre et petits déjeuners Bordeaux Centre,578608339,Aurore,Bordeaux,Centre ville (Bordeaux),44.8384569,-0.5812731999999999,Private room,155,1,0,,,5,0,0,
 1211538392436185944,Studio 25 m² indépendant dans maison de ville,361834805,Mikael,Floirac,Floirac,44.84079785085186,-0.5405317617631336,Entire home/apt,42,2,7,2025-06-01,0.72,1,364,7,
 1211664762112691931,Echoppe Bordelaise typique,19396684,Apolline Emmanuelle,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85472,-0.59139,Entire home/apt,,2,1,2024-11-03,0.13,1,0,1,3306301230698
@@ -10653,8 +10571,7 @@ studio Cosymax",590529139,Philippe,Pessac,Arago-La Chataigneraie,44.792204292412
 1221111955042991722,Maison entre ville et nature,44745746,Sandra,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.86847,-0.71414,Entire home/apt,122,2,1,2024-08-18,0.10,2,364,1,
 1221560009183884233,Appartement à louer,80180004,Marie,Merignac,Capeyron,44.849962875338406,-0.647419028726679,Entire home/apt,80,2,0,,,1,122,0,
 1221585095883426817,Maison familiale et parking,18561581,Leslie,Bordeaux,Centre ville (Bordeaux),44.84178,-0.58619,Entire home/apt,136,1,16,2025-05-11,1.64,1,14,16,33063012358D1
-1221585361441806346,"Terrasse / 2min gare / Local velos-
-motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.82298,-0.55167,Entire home/apt,121,1,67,2025-06-17,7.20,2,287,67,33063012350A1
+1221585361441806346,"Terrasse / 2min gare / Local velos- motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.82298,-0.55167,Entire home/apt,121,1,67,2025-06-17,7.20,2,287,67,33063012350A1
 1221632574374179102,Appartement Cosy avec Balcon,237282076,Héloïse,Bordeaux,La Bastide,44.8438075,-0.5583331,Entire home/apt,77,2,11,2025-06-12,1.15,1,290,11,3306301234271
 1221711303111533777,Chambre privée Bordeaux Saint Michel,92657847,Marie,Bordeaux,Bordeaux Sud,44.83099,-0.561,Private room,58,1,43,2025-06-08,4.11,2,207,43,
 1221728604212393681,Appartement Bordeaux Centre,92657847,Marie,Bordeaux,Bordeaux Sud,44.8307,-0.56088,Entire home/apt,81,1,11,2025-05-31,1.49,2,54,11,33063012355BF
@@ -10728,8 +10645,7 @@ motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.82298,-0.55167,Entire hom
 1234889737022131028,Studio en pleine nature !,428682520,Thomas,Pessac,Magonty,44.7983884819817,-0.6973542273044586,Entire home/apt,61,1,23,2025-06-21,2.57,1,347,23,
 1235219651984571645,Maison périphérie bordeaux,44745746,Sandra,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.86686,-0.71388,Entire home/apt,85,1,1,2025-04-04,0.36,2,364,1,
 1235543924642391718,logement avec terrasse couverte près de KEDGE,13870329,Georges,Talence,Talence,44.801402480135984,-0.5875710770487785,Entire home/apt,67,1,48,2025-06-25,5.93,9,232,48,
-1236017095931277360,"Appartement de luxe au Cœur
- des Chartrons",590351867,Vanessa,Bordeaux,Bordeaux Maritime,44.85693,-0.5625,Entire home/apt,118,3,0,,,1,332,0,3306301273973
+1236017095931277360,"Appartement de luxe au Cœur des Chartrons",590351867,Vanessa,Bordeaux,Bordeaux Maritime,44.85693,-0.5625,Entire home/apt,118,3,0,,,1,332,0,3306301273973
 1236048043927311050,"1 chambre SDB privée, piscine barbecue & pétanque",19092997,Sophie,Blanquefort,Blanquefort,44.905207776244325,-0.6321892887353897,Private room,83,1,0,,,1,76,0,
 1236180785912555283,Dépendances tout confort 25m2,599421427,Philippe,Merignac,Arlac,44.81722,-0.62487,Entire home/apt,47,2,14,2025-06-21,1.54,1,47,14,
 1236359569833815287,Studio,99626945,Youssef,Eysines,Eysines,44.87225358017425,-0.6323819846557699,Entire home/apt,54,1,23,2025-06-10,2.70,1,260,23,
@@ -10781,8 +10697,7 @@ motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.82298,-0.55167,Entire hom
 1244129762718988650,calme et serenité avec parking,72002043,Laurence,Bruges,Bruges,44.8821374,-0.6028445,Entire home/apt,46,1,17,2025-06-15,1.96,1,360,17,
 1244437802944649057,T2 avec terrasse et parking,360708767,Aurore,Eysines,Eysines,44.86093,-0.63619,Entire home/apt,74,2,12,2025-06-22,1.32,1,14,12,
 1244720082339461846,Charmant appartement avec balcon - Jardin Public,297645912,WeHost,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.84718,-0.57613,Entire home/apt,120,3,16,2025-06-15,1.71,21,344,16,3306301238056
-1244726354985099662,"Loue 1 chambre
-*femmes uniquement ou couple*",651783519,Brigitte,Eysines,Eysines,44.88946,-0.6447,Private room,32,1,4,2025-03-03,0.43,1,347,4,
+1244726354985099662,"Loue 1 chambre *femmes uniquement ou couple*",651783519,Brigitte,Eysines,Eysines,44.88946,-0.6447,Private room,32,1,4,2025-03-03,0.43,1,347,4,
 1245367552795132919,T2 parking et tramway,334305868,Olivier,Bgles,Bgles,44.79486,-0.55637,Entire home/apt,52,1,4,2024-10-20,0.45,13,0,4,
 1245570805592842058,Marengo - T2 au Centre de Bordeaux,576454232,Ambre,Bordeaux,Bordeaux Sud,44.8334257,-0.5676873,Entire home/apt,104,1,65,2025-06-20,7.22,18,58,65,330630104239F
 1245609157273890836,Petite maison T3 indépendante,499321858,Souleille,Pessac,France Alouette,44.79505,-0.66455,Entire home/apt,105,2,39,2025-06-15,4.16,1,142,39,
@@ -10796,8 +10711,7 @@ motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.82298,-0.55167,Entire hom
 1247626570835405691,Joli Studio bordelais,44348506,Audrey,Bordeaux,Bordeaux Sud,44.82898920533805,-0.5701210655448748,Entire home/apt,45,30,1,2025-05-31,1,2,215,1,"Available with a mobility lease only (""bail mobilité"")"
 1247697379923111958,"Maison moderne, ville et océan",581140647,Perrine,Le Haillan,Le Haillan,44.86425,-0.67811,Entire home/apt,138,5,3,2025-06-13,0.50,1,100,3,
 1247824044082345954,Apartment city center,14029903,Juliette,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85641,-0.58095,Entire home/apt,86,3,10,2025-06-20,1.32,1,73,10,3306301248267
-1247875638984685921,"Appart - proche Gare St Jean
-Logement climatisé",60250678,Florent,Bordeaux,Bordeaux Sud,44.82652194738061,-0.5519476532936096,Entire home/apt,100,2,21,2025-05-28,2.32,1,132,21,33063011868F4
+1247875638984685921,"Appart - proche Gare St Jean Logement climatisé",60250678,Florent,Bordeaux,Bordeaux Sud,44.82652194738061,-0.5519476532936096,Entire home/apt,100,2,21,2025-05-28,2.32,1,132,21,33063011868F4
 1247878195576108374,Charmant Studio Loft au Cœur de Bordeaux,594559395,Emilie,Bordeaux,Bordeaux Sud,44.83502,-0.56854,Entire home/apt,93,1,20,2025-06-10,2.17,9,350,20,3306301016381
 1248140688306419843,Maison 7 personnes - Bordeaux,47157239,Victoire,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.83156888010593,-0.5838491767644882,Entire home/apt,202,1,19,2025-06-22,2.49,1,311,19,3306301248473
 1248332737258161411,Appartement du palais,200991734,Lisa & Washington,Bordeaux,Centre ville (Bordeaux),44.83804,-0.57094,Entire home/apt,,3,48,2025-06-25,5.18,4,0,48,330630083242E
@@ -10974,8 +10888,7 @@ Logement climatisé",60250678,Florent,Bordeaux,Bordeaux Sud,44.82652194738061,-0
 1270001937942344535,Le Victor-Louis - Parking - Tramway - Wifi,10618293,Céline,Talence,Talence,44.80422548352451,-0.5900611349182161,Entire home/apt,112,1,53,2025-06-24,6.60,4,324,53,
 1270055761286890556,Duplex T3 lumineux - jardin et calme – hypercentre,5736595,Etienne,Bordeaux,Centre ville (Bordeaux),44.84396174434823,-0.5830998802949524,Entire home/apt,178,2,8,2025-06-15,5.11,1,15,8,330630131568D
 1270192336376898201,Superb apartment in Bordeaux city centre,7262566,Alexis,Bordeaux,Centre ville (Bordeaux),44.84206128825939,-0.5843808545297783,Entire home/apt,,30,1,2024-12-29,0.17,4,1,1,"Available with a mobility lease only (""bail mobilité"")"
-1270209992800446115,"Patio / 2min gare / Local velos-
-motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.8237592,-0.5526299,Entire home/apt,180,1,36,2025-06-25,4.44,2,0,36,33063012592A8
+1270209992800446115,"Patio / 2min gare / Local velos-motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.8237592,-0.5526299,Entire home/apt,180,1,36,2025-06-25,4.44,2,0,36,33063012592A8
 1270303600575366920,Studio cosy place de La Victoire,25266910,Virginie,Bordeaux,Bordeaux Sud,44.83044990723124,-0.5744721740484238,Entire home/apt,80,28,0,,,2,274,0,33063012618EF
 1270924794186778202,Bel appartement avec Parking,414256747,Alfred,Bordeaux,Nansouty - Saint Gens,44.81477,-0.57189,Entire home/apt,75,1,2,2024-12-15,0.27,61,48,2,3306301256506
 1270979337239083213,"T2 plein centre, proche tram & place de parking",170627475,Anna,Talence,Talence,44.8114881,-0.5905966,Entire home/apt,,4,6,2025-01-02,0.79,1,0,6,
@@ -11180,8 +11093,7 @@ motos/clim",595696113,Melanie,Bordeaux,Bordeaux Sud,44.8237592,-0.5526299,Entire
 1305694716113247857,"Atelier Morong, Studio d'Art",571888458,Yan,Bordeaux,Centre ville (Bordeaux),44.8451,-0.58504,Entire home/apt,46,2,7,2025-06-22,1.27,1,115,7,33063007459D3
 1306396505718054738,Charmante maison en pierre,25140361,Anne-Cécile,Bordeaux,Bordeaux Maritime,44.87733113850099,-0.5511778771619598,Entire home/apt,80,2,2,2025-06-06,2,1,172,2,33063013506BF
 1306499700661025388,"Spacieux T2 Boulevards, au pied du tram C",588794371,Lucy,Bgles,Bgles,44.814233743721495,-0.5498985482514831,Entire home/apt,53,2,8,2025-06-22,1.80,12,84,8,
-1306562446358346353,"appart bordeaux lac nord
-cité du vin",577107413,Xavier,Bordeaux,Bordeaux Maritime,44.88457529999999,-0.5501389,Entire home/apt,50,6,5,2025-06-08,1.03,1,299,5,3306301272831
+1306562446358346353,"appart bordeaux lac nord cité du vin",577107413,Xavier,Bordeaux,Bordeaux Maritime,44.88457529999999,-0.5501389,Entire home/apt,50,6,5,2025-06-08,1.03,1,299,5,3306301272831
 1307245288972233477,Touche d'Originalité à Bordeaux,107357568,Valerie,Bordeaux,Bordeaux Sud,44.8325032,-0.5740809,Private room,38,2,11,2025-05-18,2.02,5,319,11,
 1307253625863816429,Appartement Lormont,512166510,Yassine,Lormont,Lormont,44.87385,-0.51975,Entire home/apt,46,10,1,2025-01-07,0.17,1,335,1,
 1307276873669076245,House at the gates of Bordeaux and its vineyards,158387579,Paul Et Stéphanie,Villenave-d'Ornon,Villenave-d'Ornon,44.76190871555934,-0.5733863060771777,Entire home/apt,44,2,20,2025-05-12,3.47,1,332,20,
@@ -11360,8 +11272,7 @@ cité du vin",577107413,Xavier,Bordeaux,Bordeaux Maritime,44.88457529999999,-0.5
 1332575073769762976,Charmant Appartement calme avec piscine,257028050,Milène,Bordeaux,Bordeaux Maritime,44.860098266509304,-0.5665312711078169,Entire home/apt,77,1,2,2025-06-01,0.45,1,17,2,33063012855D8
 1332634361045882412,Charmante échoppe bordelaise,8313014,Christine,Bordeaux,Bordeaux Sud,44.82139,-0.56102,Private room,39,1,7,2025-06-21,1.33,1,179,7,
 1332702981265858369,Chambres chez l’habitant,29646322,Pascale,Villenave-d'Ornon,Villenave-d'Ornon,44.76630155652972,-0.5589260291404891,Private room,54,3,0,,,2,363,0,
-1332743771375217657,"Chambre d'hôte, proche du tram.Avec
-petit déjeuner",74117932,Dominique,Eysines,Eysines,44.8852473,-0.6520813,Private room,32,2,1,2025-01-16,0.19,3,58,1,
+1332743771375217657,"Chambre d'hôte, proche du tram.Avec petit déjeuner",74117932,Dominique,Eysines,Eysines,44.8852473,-0.6520813,Private room,32,2,1,2025-01-16,0.19,3,58,1,
 1332748186537411820,Bel appartement avec terrasse,177653704,Margaux,Bordeaux,Bordeaux Maritime,44.86855,-0.55113,Entire home/apt,68,1,8,2025-06-08,1.66,1,27,8,33063012857E4
 1332843182004016162,Couchage dans appartement,176783354,Alexandru,Bgles,Bgles,44.81027527197464,-0.5392552873272048,Shared room,21,3,4,2025-06-13,0.78,1,76,4,
 1333133623897356077,"COSY Apartment, 5min Gare StJean",148327913,Thomas,Bgles,Bgles,44.81194370753683,-0.5488882656942998,Entire home/apt,43,1,9,2025-05-16,2.65,2,3,9,
@@ -11601,8 +11512,7 @@ petit déjeuner",74117932,Dominique,Eysines,Eysines,44.8852473,-0.6520813,Privat
 1360186632753529929,Soho 3 -Les Chartrons - Duplex-  4 bedrooms,679345974,Audrey,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.856595405520544,-0.5747253111397521,Entire home/apt,445,1,0,,,4,183,0,3306301284184
 1360193871379984116,Soho 4 - Les Chartrons- Duplex-4 bedrooms,679345974,Audrey,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85569351931295,-0.5735610735840071,Entire home/apt,445,1,0,,,4,182,0,330630128428A
 1360272930606070047,Charmant studio,30704882,Ludivine,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.852306999993004,-0.5716342533698312,Entire home/apt,77,2,0,,,1,242,0,3306301327965
-1360334223415289394,"loyer 
-1 semaine ou colocation",598240414,Annette Nelcie,Pessac,Saige,44.7903274,-0.6328908999999999,Private room,29,4,0,,,1,365,0,
+1360334223415289394,"loyer 1 semaine ou colocation",598240414,Annette Nelcie,Pessac,Saige,44.7903274,-0.6328908999999999,Private room,29,4,0,,,1,365,0,
 1360680816148791139,Chambre dans Maison avec Jardin,7649076,Gabriel,Talence,Talence,44.7987125,-0.5876918999999999,Private room,,1,0,,,1,0,0,
 1360737543459770688,Appartement,679908512,Amandine Isabelle Claire,Bgles,Bgles,44.79606135459532,-0.5623302262303908,Entire home/apt,100,2,1,2025-05-16,0.73,1,344,1,
 1360865296483990637,Bel appartement à Lormont,204224389,Isabelle,Lormont,Lormont,44.88025848972639,-0.5225484072846034,Entire home/apt,68,2,2,2025-06-15,2,1,36,2,
@@ -11793,8 +11703,7 @@ petit déjeuner",74117932,Dominique,Eysines,Eysines,44.8852473,-0.6520813,Privat
 1383884780728258115,Ravissant T1bis  en duplex,6307546,Christine,Bordeaux,Bordeaux Sud,44.83138,-0.57628,Entire home/apt,60,2,8,2025-06-22,5.00,1,330,8,3306301320298
 1383916061836687225,"Studio Alba, lumineux rénové au cœur des Chartrons",321162574,Coralie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.854059139148326,-0.5698758736252785,Entire home/apt,44,30,1,2025-05-02,0.54,26,114,1,"Available with a mobility lease only (""bail mobilité"")"
 1383916982497218117,Le Spot Bordelais - T3 Terrasse- Tram,25578577,Delphine,Bruges,Bruges,44.8805695,-0.6237885000000001,Entire home/apt,75,1,10,2025-06-18,3.66,5,167,10,
-1383975503813967817,"Chez Adrien au Haillan
-Appt rez de chaussée jardin",33555239,Adrien,Le Haillan,Le Haillan,44.869423,-0.6784279999999999,Entire home/apt,53,2,9,2025-06-13,4.91,1,193,9,
+1383975503813967817,"Chez Adrien au Haillan Appt rez de chaussée jardin",33555239,Adrien,Le Haillan,Le Haillan,44.869423,-0.6784279999999999,Entire home/apt,53,2,9,2025-06-13,4.91,1,193,9,
 1384052005537644451,"Centre historique climatisé, jacuzzi, jeux arcade",686081409,Vincent,Bordeaux,Centre ville (Bordeaux),44.8394777,-0.5746424,Entire home/apt,151,1,14,2025-06-14,5.12,1,326,14,3306300955525
 1384060065259942631,L'écrin Lebrun - Hypercentre,361050078,Louis,Bordeaux,Centre ville (Bordeaux),44.8447059,-0.5827736,Entire home/apt,71,3,5,2025-06-23,3.75,1,297,5,33063012895C9
 1384111735155594799,Judaïque wonder,47630405,Nicolas,Bordeaux,Centre ville (Bordeaux),44.840272469886656,-0.5866570169015799,Entire home/apt,128,1,0,,,32,60,0,33063011367D5
@@ -11842,8 +11751,7 @@ Appt rez de chaussée jardin",33555239,Adrien,Le Haillan,Le Haillan,44.869423,-0
 1389259746365843977,Maison avec jardin Pessac,59210818,Bertille,Pessac,Verthamon,44.81745894736761,-0.6212957562740902,Entire home/apt,77,3,0,,,1,13,0,
 1389616014050404865,Studio bordeaux centre,46612608,Anna,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.831889421164504,-0.5820939783347583,Entire home/apt,38,30,0,,,2,358,0,"Available with a mobility lease only (""bail mobilité"")"
 1389640992975705866,Auma Home - Studio avec terrasse,221866676,Aurelie,Bordeaux,Bordeaux Sud,44.82673,-0.56676,Entire home/apt,78,1,7,2025-06-25,2.66,1,263,7,330630130849D
-1389654625260961903,"Mérignac-Centre, Tram
-direct Bordeaux, aéroport",24813174,Yves,Merignac,Centre ville (Merignac),44.840925,-0.6421829,Private room,40,1,21,2025-06-22,10.16,1,188,21,
+1389654625260961903,"Mérignac-Centre, Tram direct Bordeaux, aéroport",24813174,Yves,Merignac,Centre ville (Merignac),44.840925,-0.6421829,Private room,40,1,21,2025-06-22,10.16,1,188,21,
 1389670931373409389,Grand appartement à Bordeaux,59545522,Fanny,Bordeaux,Centre ville (Bordeaux),44.8497473,-0.5909979,Entire home/apt,156,1,3,2025-06-22,1.34,1,180,3,33063013090E5
 1389775954171222962,"Appartement familial calme,  5 min gare St Jean",686767392,Marie Irène,Bordeaux,Bordeaux Sud,44.82219551052097,-0.5539267419735203,Entire home/apt,135,1,7,2025-06-19,2.84,1,23,7,3306301314421
 1389892633952438859,Appartement Bordeaux centre,58593265,Marc,Bordeaux,Bordeaux Sud,44.83366414260072,-0.5682440668041349,Entire home/apt,72,1,0,,,1,365,0,330630131493F
@@ -12060,8 +11968,7 @@ direct Bordeaux, aéroport",24813174,Yves,Merignac,Centre ville (Merignac),44.84
 1408810144601716053,Bel appartement avec balcon,270147698,Roux,Floirac,Floirac,44.82849773343783,-0.5271134153008461,Entire home/apt,46,2,2,2025-05-11,1.22,1,265,2,
 1408916468299031929,Charmant studio,95647431,Alexandra,Bordeaux,Caudran,44.84844,-0.61589,Entire home/apt,48,30,0,,,1,90,0,"Available with a mobility lease only (""bail mobilité"")"
 1409254304171372341,Au calme sur les toits,66755361,Charles,Bordeaux,Nansouty - Saint Gens,44.823091740157885,-0.5710982034760755,Entire home/apt,100,2,1,2025-06-15,1,1,325,1,330630132702F
-1409287464343078061,"Maison avec jardin
-climatisation et parking privé",40195692,Emmanuelle,Bordeaux,Bordeaux Maritime,44.87644,-0.55274,Entire home/apt,150,7,0,,,1,15,0,3306301327341
+1409287464343078061,"Maison avec jardin climatisation et parking privé",40195692,Emmanuelle,Bordeaux,Bordeaux Maritime,44.87644,-0.55274,Entire home/apt,150,7,0,,,1,15,0,3306301327341
 1409310169641059346,GuestReady - Sunny Retreat with Tower Views,691449160,Ashweetha,Bordeaux,Centre ville (Bordeaux),44.83755,-0.57579,Entire home/apt,73,30,1,2025-06-01,1,1,229,1,"Available with a mobility lease only (""bail mobilité"")"
 1409339554558452205,Maison chic et jardin Chartrons,17461526,Hélène,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85282110000001,-0.574014,Entire home/apt,378,4,0,,,1,329,0,3306301327447
 1409366856324090513,Mandala - Superbe appartement 1 ch 58m²,72691486,Arnaud,Bordeaux,Centre ville (Bordeaux),44.8376733,-0.5745161999999999,Entire home/apt,112,90,0,,,83,10,0,"Available with a mobility lease only (""bail mobilité"")"
@@ -12138,8 +12045,7 @@ climatisation et parking privé",40195692,Emmanuelle,Bordeaux,Bordeaux Maritime,
 1415039734334453178,Appartement T2 Bordeaux centre,280556148,Lilou,Bordeaux,Bordeaux Sud,44.832804,-0.5768173,Entire home/apt,67,1,0,,,1,12,0,330630114434A
 1415068338435583278,Grand Louis Mie - T6 Triplex au Centre de Bordeaux,576454232,Ambre,Bordeaux,Saint Augustin - Tauzin - Alphonse Dupeux,44.8313056,-0.58246,Entire home/apt,368,1,0,,,18,24,0,3306301223854
 1415084414391544231,Appartement centre historique,13779218,Julien,Bordeaux,Centre ville (Bordeaux),44.836168411611766,-0.5724335037769878,Private room,63,3,1,2025-06-06,1,4,0,1,
-1415148710171419227,"Appartement T2
-Logement entier",61218902,Clément,Carbon-Blanc,Carbon-Blanc,44.88753,-0.51401,Private room,32,2,0,,,2,143,0,
+1415148710171419227,"Appartement T2 Logement entier",61218902,Clément,Carbon-Blanc,Carbon-Blanc,44.88753,-0.51401,Private room,32,2,0,,,2,143,0,
 1415213556258214475,Grand T2 Bassins À Flot,16678044,Camille,Bordeaux,Bordeaux Maritime,44.86559,-0.55365,Entire home/apt,65,2,0,,,1,257,0,330630133171C
 1415246235036154630,Petite maison toute équipée,155189463,Alexandre,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.86728,-0.71187,Entire home/apt,48,6,0,,,1,56,0,
 1415247453214580069,Appartement lumineux avec terrasse et parking,594559395,Emilie,Merignac,Centre ville (Merignac),44.840490879447074,-0.6684637935314317,Entire home/apt,74,1,4,2025-06-10,2.86,9,359,4,
@@ -12210,8 +12116,7 @@ Logement entier",61218902,Clément,Carbon-Blanc,Carbon-Blanc,44.88753,-0.51401,P
 1420120656621409714,L'Atelier Bordelais - Centre ville - Elégant,333332934,Elodie,Bordeaux,Centre ville (Bordeaux),44.84349142908366,-0.5850213450988729,Entire home/apt,116,1,0,,,6,365,0,3306301239198
 1420124548003149186,Le Castéja Chic - Elégance en Centre Ville,333332934,Elodie,Bordeaux,Centre ville (Bordeaux),44.84139441496759,-0.585112915684416,Entire home/apt,141,1,0,,,6,365,0,330630123898C
 1420145929711324317,Echoppe comme un loft,21257864,Florence,Le Bouscat,Le Bouscat,44.8613852,-0.5994444999999999,Entire home/apt,162,4,0,,,1,20,0,
-1420207856750827685,"Haut de maison balcon
-4 chambres",522496304,Malika,Bassens,Bassens,44.8964426,-0.5195208,Entire home/apt,170,1,0,,,1,365,0,
+1420207856750827685,"Haut de maison balcon 4 chambres",522496304,Malika,Bassens,Bassens,44.8964426,-0.5195208,Entire home/apt,170,1,0,,,1,365,0,
 1420255712485067569,Maison t3 avec Grand jardin,94349007,Jérôme,Saint-Mdard-en-Jalles,Saint-Mdard-en-Jalles,44.895593113738094,-0.732720913936122,Entire home/apt,122,6,1,2025-05-16,0.73,2,21,1,
 1420275935271930521,Le Studio ensoleillé,328126455,Valérie,Blanquefort,Blanquefort,44.9283523099222,-0.634905496591981,Entire home/apt,43,1,6,2025-06-24,6,8,261,6,
 1420313477794601527,Superbe appartement rue St-Catherine-Spa-parking,8253146,Aurelien,Bordeaux,Bordeaux Sud,44.8317,-0.57139,Entire home/apt,132,1,10,2025-06-17,6.98,4,132,10,Exempt - hotel-type listing
@@ -12335,8 +12240,7 @@ Logement entier",61218902,Clément,Carbon-Blanc,Carbon-Blanc,44.88753,-0.51401,P
 1430229016071872860,Villa - Mérignac,35851158,Anthoni,Merignac,Bourran,44.8490124147432,-0.6368232315944257,Entire home/apt,436,7,0,,,2,277,0,
 1430229516371809223,Duplex avec Terrasse Bordeaux - Lumière & Vue,697783850,Denis,Bordeaux,Bordeaux Sud,44.83306,-0.5678,Entire home/apt,280,2,0,,,1,360,0,
 1430366669523055425,Duplex,675841432,Mohamed,Bgles,Bgles,44.81140160323489,-0.553987579950744,Entire home/apt,59,2,0,,,2,365,0,
-1430415463432574743,"Appart. 60 m² (3 lits dortoir)
- Tarif au lit",697829117,Karine,Blanquefort,Blanquefort,44.90527324818462,-0.6366467106251745,Shared room,24,2,1,2025-06-20,1,1,356,1,
+1430415463432574743,"Appart. 60 m² (3 lits dortoir) Tarif au lit",697829117,Karine,Blanquefort,Blanquefort,44.90527324818462,-0.6366467106251745,Shared room,24,2,1,2025-06-20,1,1,356,1,
 1430428138747811168,Grande maison pour 7 pers. avec jardin & parking,148638642,Tatiana,Talence,Talence,44.79631699999999,-0.589626,Entire home/apt,112,4,0,,,11,52,0,
 1430466959573339552,Ch. d'hôtes familiale 2 Chambres,28123747,Pierre,Saint-Aubin-de-Mdoc,Saint-Aubin-de-Mdoc,44.9169961,-0.7455830000000001,Private room,68,1,0,,,1,313,0,
 1430500744059912518,#5 t2 avec parking sur Talence,334305868,Olivier,Talence,Talence,44.80801733912896,-0.5785817369821007,Entire home/apt,51,1,3,2025-06-24,3,13,307,3,
@@ -12358,8 +12262,7 @@ Logement entier",61218902,Clément,Carbon-Blanc,Carbon-Blanc,44.88753,-0.51401,P
 1431657356066032362,Maison jardin 6 chambres type étudiant Talence,24298308,Nguyen,Talence,Talence,44.8061877457215,-0.5773275571178399,Entire home/apt,68,4,0,,,1,25,0,
 1431758069760764604,Studio climatisé tout équipé privé avec jardinet,309719418,David,Merignac,Chemin Long,44.81861383897194,-0.6676236773418901,Entire home/apt,57,2,0,,,2,360,0,
 1431832334472993240,L'Écrin Vert - Maison 6 Chambres 12 Pers. à Bdx,572623635,Steve,Gradignan,Gradignan,44.766338393131214,-0.5992939317229806,Entire home/apt,179,4,0,,,6,360,0,
-1431839605246718514,"Chez Marie,
-Appartement",696909472,Marie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85297730127366,-0.5844355937360124,Entire home/apt,116,2,0,,,1,81,0,330630134192D
+1431839605246718514,"Chez Marie, Appartement",696909472,Marie,Bordeaux,Chartrons - Grand Parc - Jardin Public,44.85297730127366,-0.5844355937360124,Entire home/apt,116,2,0,,,1,81,0,330630134192D
 1431886777121852696,Confortable T3 aux Chartrons,134423646,Maria Angeles,Bordeaux,Bordeaux Maritime,44.861743,-0.5655846,Entire home/apt,93,2,1,2025-06-16,1,1,362,1,330630052870E
 1431948704310871360,-JustChill -6 pers- ParcBourran-,216978708,Benjamin,Merignac,La Glacire,44.8333,-0.62434,Entire home/apt,84,2,1,2025-06-11,1,6,82,1,
 1432037094319048521,Chambre à Pessac proche du Tram,331173601,Stephane,Pessac,Arago-La Chataigneraie,44.78981068631169,-0.6410832264587474,Private room,29,2,1,2025-06-20,1,3,336,1,
